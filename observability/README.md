@@ -24,3 +24,13 @@ These diagrams should make the path from raw signals to action obvious at a glan
 ## Use Guidance
 
 Use this family when the visual needs to show how telemetry becomes action.
+
+<!-- reference-architecture-inventory:start -->
+
+## Repository reference architectures
+
+- **RA-03 — AI-Driven Observability Framework:** Logical [SVG](../exports/reference-architectures/ra-03-ai-driven-observability-framework-ai-driven-observability-framework.svg) · [PNG](../exports/reference-architectures/ra-03-ai-driven-observability-framework-ai-driven-observability-framework.png) · [PDF](../exports/reference-architectures/ra-03-ai-driven-observability-framework-ai-driven-observability-framework.pdf) · [Draw.io](../source-files/reference-architectures/ra-03-ai-driven-observability-framework-ai-driven-observability-framework.drawio)
+
+See the [complete inventory](../evidence/reference-architecture-inventory.md).
+
+<!-- reference-architecture-inventory:end -->

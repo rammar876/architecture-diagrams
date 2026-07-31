@@ -21,3 +21,12 @@ Exports here should be easy to reference, easy to publish, and easy to reuse.
 ## Export Rule
 
 Every export should be traceable back to a source file and a clear purpose.
+
+## Published reference architectures
+
+The canonical SVG, 2× PNG, and single-page PDF exports for all 31 registered
+repository architectures are listed in the
+[reference architecture inventory](../evidence/reference-architecture-inventory.md).
+
+Icon-based runtime topology exports are listed separately in the
+[deployment architecture inventory](../evidence/deployment-architecture-inventory.md).

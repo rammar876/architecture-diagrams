@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+<title id="title">RA-02: ADIP Core governed institutional intelligence runtime</title>
+<desc id="desc">Show the private access boundary, Next.js application surfaces, governed institutional operating loop, registries, and current JSON persistence.</desc>
+<metadata id="drawio-source" data-encoding="base64">PG14ZmlsZSBob3N0PSJhcHAuZGlhZ3JhbXMubmV0IiBtb2RpZmllZD0iMjAyNi0wNy0yN1QwMDowMDowMC4wMDBaIiBhZ2VudD0iQ29kZXggcmVmZXJlbmNlIGFyY2hpdGVjdHVyZSBnZW5lcmF0b3IiIHZlcnNpb249IjI0LjcuMTciPgo8ZGlhZ3JhbSBpZD0iUkEtMDIiIG5hbWU9IlJBLTAyIj4KPG14R3JhcGhNb2RlbCBkeD0iMTgwMCIgZHk9IjExMDAiIGdyaWQ9IjEiIGdyaWRTaXplPSIxMCIgZ3VpZGVzPSIxIiB0b29sdGlwcz0iMSIgY29ubmVjdD0iMSIgYXJyb3dzPSIxIiBmb2xkPSIxIiBwYWdlPSIxIiBwYWdlU2NhbGU9IjEiIHBhZ2VXaWR0aD0iMTgwMCIgcGFnZUhlaWdodD0iMTEwMCIgYmFja2dyb3VuZD0iI0ZGRkZGRiIgbWF0aD0iMCIgc2hhZG93PSIwIj4KPHJvb3Q+PG14Q2VsbCBpZD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLXBhZ2UiIHZhbHVlPSIwMC1wYWdlIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci16b25lcyIgdmFsdWU9IjEwLXpvbmVzIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1ub2RlcyIgdmFsdWU9IjIwLW5vZGVzIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1wcmltYXJ5IiB2YWx1ZT0iMzAtcHJpbWFyeS1mbG93cyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItY29udHJvbCIgdmFsdWU9IjQwLWNvbnRyb2wtZmVlZGJhY2siIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWJvdW5kYXJ5IiB2YWx1ZT0iNTAtdHJ1c3QtYm91bmRhcmllcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItYW5ub3RhdGlvbnMiIHZhbHVlPSI2MC1hbm5vdGF0aW9ucyIgcGFyZW50PSIwIi8+CjxteENlbGwgaWQ9InBhZ2UtYmFja2dyb3VuZCIgdmFsdWU9IiIgc3R5bGU9InNoYXBlPXJlY3RhbmdsZTtmaWxsQ29sb3I9I0ZGRkZGRjtzdHJva2VDb2xvcj1ub25lO2xvY2tlZD0xOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLXBhZ2UiPjxteEdlb21ldHJ5IHg9IjAiIHk9IjAiIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjExMDAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IloxIiB2YWx1ZT0iUmVzdHJpY3RlZCBhY2Nlc3MgYm91bmRhcnkg4oCUIFNTTy9NRkEgdGFyZ2V0IiBzdHlsZT0ic3dpbWxhbmU7aG9yaXpvbnRhbD0xO3N0YXJ0U2l6ZT0zNDtyb3VuZGVkPTE7ZmlsbENvbG9yPW5vbmU7c3Ryb2tlQ29sb3I9I0I5NEE0ODtkYXNoZWQ9MTtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ib3VuZGFyeSI+PG14R2VvbWV0cnkgeD0iNjAiIHk9IjEzMCIgd2lkdGg9IjE2ODAiIGhlaWdodD0iNzkwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJaMiIgdmFsdWU9IkV4cGVyaWVuY2UgYW5kIEFQSSBsYXllciIgc3R5bGU9InN3aW1sYW5lO2hvcml6b250YWw9MTtzdGFydFNpemU9MzQ7cm91bmRlZD0xO2ZpbGxDb2xvcj1ub25lO3N0cm9rZUNvbG9yPSNBQUIyQkQ7ZGFzaGVkPTA7bG9ja2VkPTE7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItem9uZXMiPjxteEdlb21ldHJ5IHg9IjkwIiB5PSIxNzUiIHdpZHRoPSIxNjIwIiBoZWlnaHQ9IjE3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iWjMiIHZhbHVlPSJJbnN0aXR1dGlvbmFsIG9wZXJhdGluZyBzeXN0ZW0iIHN0eWxlPSJzd2ltbGFuZTtob3Jpem9udGFsPTE7c3RhcnRTaXplPTM0O3JvdW5kZWQ9MTtmaWxsQ29sb3I9bm9uZTtzdHJva2VDb2xvcj0jQUFCMkJEO2Rhc2hlZD0wO2xvY2tlZD0xOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLXpvbmVzIj48bXhHZW9tZXRyeSB4PSI5MCIgeT0iMzcwIiB3aWR0aD0iMTYyMCIgaGVpZ2h0PSIzMDAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ilo0IiB2YWx1ZT0iR292ZXJuZWQgc3RhdGUgYW5kIGV2aWRlbmNlIiBzdHlsZT0ic3dpbWxhbmU7aG9yaXpvbnRhbD0xO3N0YXJ0U2l6ZT0zNDtyb3VuZGVkPTE7ZmlsbENvbG9yPW5vbmU7c3Ryb2tlQ29sb3I9I0FBQjJCRDtkYXNoZWQ9MDtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci16b25lcyI+PG14R2VvbWV0cnkgeD0iOTAiIHk9IjY5NSIgd2lkdGg9IjE2MjAiIGhlaWdodD0iMTkwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMS0xLTEiIHZhbHVlPSJhdXRoZW50aWNhdGVkIGludGVyYWN0aW9uIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkExIiB0YXJnZXQ9IkEyIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTItMS0xIiB2YWx1ZT0iY29tbWFuZHMgLyBxdWVyaWVzIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkEyIiB0YXJnZXQ9IkEzIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTMtMS0xIiB2YWx1ZT0idmVyaWZ5IHNlc3Npb24iIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jQjk0QTQ4O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTE7ZW5kQXJyb3c9b3BlbjtlbmRGaWxsPTA7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLWNvbnRyb2wiIHNvdXJjZT0iQTMiIHRhcmdldD0iQTQiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNC0xLTEiIHZhbHVlPSJhY3RvciBjb250ZXh0IiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0xO2VuZEFycm93PW9wZW47ZW5kRmlsbD0wOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1jb250cm9sIiBzb3VyY2U9IkE0IiB0YXJnZXQ9IkE1Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTUtMS0xIiB2YWx1ZT0iaW52b2tlIGNhcGFiaWxpdHkiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iQTMiIHRhcmdldD0iQTYiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNi0xLTEiIHZhbHVlPSJjb29yZGluYXRlIHdvcmtmbG93IiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkE2IiB0YXJnZXQ9IkE3Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTctMS0xIiB2YWx1ZT0iZXZhbHVhdGUgY29udGV4dCIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJBNiIgdGFyZ2V0PSJBOCI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkU4LTEtMSIgdmFsdWU9ImNhbmRpZGF0ZSBhY3Rpb24iIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iQTciIHRhcmdldD0iQTkiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFOS0xLTEiIHZhbHVlPSJyaXNrIC8gYXNzZXNzbWVudCIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJBOCIgdGFyZ2V0PSJBMTAiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMTAtMS0xIiB2YWx1ZT0icmVjb21tZW5kYXRpb24iIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iQTkiIHRhcmdldD0iQTExIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTExLTEtMSIgdmFsdWU9InBvbGljeSBjb25zdHJhaW50cyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MTtlbmRBcnJvdz1vcGVuO2VuZEZpbGw9MDsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItY29udHJvbCIgc291cmNlPSJBMTAiIHRhcmdldD0iQTExIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTEyLTEtMSIgdmFsdWU9ImFwcHJvdmVkIGRlY2lzaW9uIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzhBNUEwMDtzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkExMSIgdGFyZ2V0PSJBMTIiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMTMtMS0xIiB2YWx1ZT0ib3V0Y29tZSIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJBMTIiIHRhcmdldD0iQTEzIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTE0LTEtMSIgdmFsdWU9ImxlYXJuaW5nIGxvb3AiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jNzQ1MUE2O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTE7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1jb250cm9sIiBzb3VyY2U9IkExMyIgdGFyZ2V0PSJBNiI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxNS0xLTEiIHZhbHVlPSJyZWdpc3RyeSByZWFkcyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJBNiIgdGFyZ2V0PSJBMTQiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMTYtMS0xIiB2YWx1ZT0ibWVtb3J5IHJlYWQvd3JpdGUiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iQTgiIHRhcmdldD0iQTE1Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTE3LTEtMSIgdmFsdWU9ImV2aWRlbmNlICsgbGluZWFnZSIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MTtlbmRBcnJvdz1vcGVuO2VuZEZpbGw9MDsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItY29udHJvbCIgc291cmNlPSJBMTAiIHRhcmdldD0iQTE2Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTE4LTEtMSIgdmFsdWU9ImF0b21pYyBwZXJzaXN0ZW5jZSIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJBMTIiIHRhcmdldD0iQTE3Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTE5LTEtMSIgdmFsdWU9InByb2R1Y3Rpb24gbWlncmF0aW9uIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9Izc0NTFBNjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0xO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItY29udHJvbCIgc291cmNlPSJBMTciIHRhcmdldD0iQTE4Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTEiIHZhbHVlPSJJbnRlcm5hbCBvcGVyYXRvciIgZXZpZGVuY2U9IlJFQURNRS5tZCwgZG9jcy9pbnRlcm5hbC1zaWduLWluLm1kIiByb2xlPSJBY3RvciIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTY7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0Y1RjdGQTtzdHJva2VDb2xvcj0jNUY2QjdBO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjExNSIgeT0iMjI1IiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjY0IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJBMiIgdmFsdWU9Ik5leHQuanMgYXBwIHN1cmZhY2VzIiBldmlkZW5jZT0iYXBwLy9wYWdlLnRzeCIgcm9sZT0iUHJvY2VzcyIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjMzMCIgeT0iMjA1IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjkwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJBMyIgdmFsdWU9IlJvdXRlIGhhbmRsZXJzIiBldmlkZW5jZT0iYXBwL2FwaS8vcm91dGUudHMiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI2MjAiIHk9IjIwNSIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI5MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTQiIHZhbHVlPSJTZXNzaW9uIHZlcmlmaWNhdGlvbiIgZXZpZGVuY2U9Im1vZHVsZXMvYXV0aC9zZXNzaW9uLnRzLCBzZXNzaW9uVG9rZW4udHMiIHJvbGU9IkNvbnRyb2wiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InNoYXBlPWhleGFnb247cGVyaW1ldGVyPWhleGFnb25QZXJpbWV0ZXIyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGREVDRUM7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI5MjAiIHk9IjIxMiIgd2lkdGg9IjE4MCIgaGVpZ2h0PSI3NiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTUiIHZhbHVlPSJBdWRpdCBzZXJ2aWNlIiBldmlkZW5jZT0ibW9kdWxlcy9hdWRpdC8qIiByb2xlPSJDb250cm9sIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJzaGFwZT1oZXhhZ29uO3BlcmltZXRlcj1oZXhhZ29uUGVyaW1ldGVyMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRkRFQ0VDO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iMTIxMCIgeT0iMjEyIiB3aWR0aD0iMTgwIiBoZWlnaHQ9Ijc2IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJBNiIgdmFsdWU9Ik9wZXJhdGluZy1sb29wIG9yY2hlc3RyYXRvciIgZXZpZGVuY2U9Im1vZHVsZXMvaW5zdGl0dXRpb25hbC1vcGVyYXRpbmctc3lzdGVtL29wZXJhdGluZ0xvb3BPcmNoZXN0cmF0b3IudHMiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxNTUiIHk9IjQzMCIgd2lkdGg9IjIyNSIgaGVpZ2h0PSI4OCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTciIHZhbHVlPSJXb3JrZmxvdyArIGNvb3JkaW5hdGlvbiBpbnRlbGxpZ2VuY2UiIGV2aWRlbmNlPSJtb2R1bGVzL3dvcmtmbG93LWludGVsbGlnZW5jZS8qLCBtb2R1bGVzL2Nvb3JkaW5hdGlvbi1pbnRlbGxpZ2VuY2UvKiIgcm9sZT0iUHJvY2VzcyIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjQ1NSIgeT0iNDEwIiB3aWR0aD0iMjM1IiBoZWlnaHQ9Ijg4IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJBOCIgdmFsdWU9IkFzc2Vzc21lbnQgKyByZWFzb25pbmcgaW50ZWxsaWdlbmNlIiBldmlkZW5jZT0ibW9kdWxlcy9hc3Nlc3NtZW50LWludGVsbGlnZW5jZS8qLCBtb2R1bGVzL3JlYXNvbmluZy1pbnRlbGxpZ2VuY2UvKiIgcm9sZT0iUHJvY2VzcyIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjQ1NSIgeT0iNTM1IiB3aWR0aD0iMjM1IiBoZWlnaHQ9Ijg4IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJBOSIgdmFsdWU9IlJlY29tbWVuZGF0aW9uIGludGVsbGlnZW5jZSIgZXZpZGVuY2U9Im1vZHVsZXMvcmVjb21tZW5kYXRpb24taW50ZWxsaWdlbmNlLyoiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI3NjUiIHk9IjQxMCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSI4OCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTEwIiB2YWx1ZT0iR292ZXJuYW5jZSBpbnRlbGxpZ2VuY2UiIGV2aWRlbmNlPSJtb2R1bGVzL2dvdmVybmFuY2UtaW50ZWxsaWdlbmNlLyoiIHJvbGU9IkNvbnRyb2wiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InNoYXBlPWhleGFnb247cGVyaW1ldGVyPWhleGFnb25QZXJpbWV0ZXIyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGREVDRUM7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI3NjUiIHk9IjUzNSIgd2lkdGg9IjIyMCIgaGVpZ2h0PSI4OCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTExIiB2YWx1ZT0iRGVjaXNpb24gKyBhY3Rpb24gcHJvcG9zYWwiIGV2aWRlbmNlPSJtb2R1bGVzL2RlY2lzaW9uLXJlZ2lzdHJ5LyosIG1vZHVsZXMvYWN0aW9uLXByb3Bvc2FsLyoiIHJvbGU9IkRlY2lzaW9uIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJyaG9tYnVzO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGRkY0RDY7c3Ryb2tlQ29sb3I9I0I3NzkxRjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMDg1IiB5PSI0MzAiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTEwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJBMTIiIHZhbHVlPSJBcHBseSAvIGNvbW1pdCAvIHJvbGxiYWNrIiBldmlkZW5jZT0ibW9kdWxlcy9wcm9kdWN0LXJlZ2lzdHJ5L3Byb2R1Y3RDb21taXRTZXJ2aWNlLnRzLCBwcm9kdWN0Um9sbGJhY2sudHMiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMzcwIiB5PSI0MzAiIHdpZHRoPSIyMjAiIGhlaWdodD0iODgiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkExMyIgdmFsdWU9IkxlYXJuaW5nICsgZmVlZGJhY2siIGV2aWRlbmNlPSJtb2R1bGVzL3Byb2R1Y3QtbGVhcm5pbmcvKiwgbW9kdWxlcy9mZWVkYmFjay1zaWduYWxzLyoiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMzcwIiB5PSI1NTUiIHdpZHRoPSIyMjAiIGhlaWdodD0iNzYiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkExNCIgdmFsdWU9IkRvbWFpbiwgcHJvZHVjdCwgcG9saWN5IHJlZ2lzdHJpZXMiIGV2aWRlbmNlPSJtb2R1bGVzL2RvbWFpbi1yZWdpc3RyeS8qLCBwcm9kdWN0LXJlZ2lzdHJ5LyosIGFkYXB0aXZlLXBvbGljeS8qIiByb2xlPSJEYXRhIHN0b3JlIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJzaGFwZT1jeWxpbmRlcjM7Ym91bmRlZExibD0xO2JhY2tncm91bmRPdXRsaW5lPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U5RjdFRjtzdHJva2VDb2xvcj0jMkU3RDVCO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjE1NSIgeT0iNzUwIiB3aWR0aD0iMjQ1IiBoZWlnaHQ9IjgyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJBMTUiIHZhbHVlPSJJbnN0aXR1dGlvbmFsIG1lbW9yeSIgZXZpZGVuY2U9Im1vZHVsZXMvaW5zdGl0dXRpb25hbC1tZW1vcnkvKiIgcm9sZT0iRGF0YSBzdG9yZSIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0ic2hhcGU9Y3lsaW5kZXIzO2JvdW5kZWRMYmw9MTtiYWNrZ3JvdW5kT3V0bGluZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOUY3RUY7c3Ryb2tlQ29sb3I9IzJFN0Q1QjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI1MDAiIHk9Ijc1MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI4MiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTE2IiB2YWx1ZT0iS25vd2xlZGdlIGdyYXBoICsgbGluZWFnZSIgZXZpZGVuY2U9Im1vZHVsZXMva25vd2xlZGdlLWdyYXBoLyosIHJlZ2lzdHJ5LWdvdmVybmFuY2UvKiIgcm9sZT0iRGF0YSBzdG9yZSIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0ic2hhcGU9Y3lsaW5kZXIzO2JvdW5kZWRMYmw9MTtiYWNrZ3JvdW5kT3V0bGluZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOUY3RUY7c3Ryb2tlQ29sb3I9IzJFN0Q1QjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI4MTUiIHk9Ijc1MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI4MiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQTE3IiB2YWx1ZT0iTG9jYWwgSlNPTiBydW50aW1lIHN0b3JlIiBldmlkZW5jZT0ibW9kdWxlcy9zdG9yYWdlL3N0b3JlLnRzLCBkYXRhLyIgcm9sZT0iRGF0YSBzdG9yZSIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0ic2hhcGU9Y3lsaW5kZXIzO2JvdW5kZWRMYmw9MTtiYWNrZ3JvdW5kT3V0bGluZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOUY3RUY7c3Ryb2tlQ29sb3I9IzJFN0Q1QjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMTMwIiB5PSI3NTAiIHdpZHRoPSIyMTAiIGhlaWdodD0iODIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkExOCIgdmFsdWU9Ik1hbmFnZWQgZHVyYWJsZSBzdG9yZSIgZXZpZGVuY2U9ImRvY3MvZGVwbG95bWVudC10b3BvbG9neS5tZCIgcm9sZT0iRGF0YSBzdG9yZSIgc3RhdHVzPSJ0YXJnZXQiIHN0eWxlPSJzaGFwZT1jeWxpbmRlcjM7Ym91bmRlZExibD0xO2JhY2tncm91bmRPdXRsaW5lPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U5RjdFRjtzdHJva2VDb2xvcj0jMkU3RDVCO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTE7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjE0MzUiIHk9Ijc1MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI4MiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+CjxteENlbGwgaWQ9ImZpZ3VyZS10aXRsZSIgdmFsdWU9IlJBLTAyIOKAlCBBRElQIENvcmUgZ292ZXJuZWQgaW5zdGl0dXRpb25hbCBpbnRlbGxpZ2VuY2UgcnVudGltZSIgc3R5bGU9InRleHQ7aHRtbD0xO2FsaWduPWxlZnQ7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0yNDtmb250U3R5bGU9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1hbm5vdGF0aW9ucyI+PG14R2VvbWV0cnkgeD0iNjAiIHk9IjM0IiB3aWR0aD0iMTMwMCIgaGVpZ2h0PSI0MiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+CjxteENlbGwgaWQ9ImZpZ3VyZS1zdWJ0aXRsZSIgdmFsdWU9ImFkaXAtY29yZSDCtyBTaG93IHRoZSBwcml2YXRlIGFjY2VzcyBib3VuZGFyeSwgTmV4dC5qcyBhcHBsaWNhdGlvbiBzdXJmYWNlcywgZ292ZXJuZWQgaW5zdGl0dXRpb25hbCBvcGVyYXRpbmcgbG9vcCwgcmVnaXN0cmllcywgYW5kIGN1cnJlbnQgSlNPTiBwZXJzaXN0ZW5jZS4iIHN0eWxlPSJ0ZXh0O2h0bWw9MTthbGlnbj1sZWZ0O3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTM7Zm9udENvbG9yPSM0NzU1Njk7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjYwIiB5PSI3OCIgd2lkdGg9IjE0NTAiIGhlaWdodD0iMjgiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtYmFkZ2UiIHZhbHVlPSJJTVBMRU1FTlRFRCArIFRBUkdFVCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTUwO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTE7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQzsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1hbm5vdGF0aW9ucyI+PG14R2VvbWV0cnkgeD0iMTUzMCIgeT0iNDAiIHdpZHRoPSIyMTAiIGhlaWdodD0iMzIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjwvcm9vdD4KPC9teEdyYXBoTW9kZWw+CjwvZGlhZ3JhbT4KPC9teGZpbGU+</metadata>
+<defs>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3973AC"/></marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#B94A48" stroke-width="1.5"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7451A6"/></marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8A5A00"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+    .figure-title { font-size: 24px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #475569; }
+    .badge { font-size: 11px; font-weight: 700; letter-spacing: .6px; }
+    .zone { font-size: 14px; font-weight: 700; fill: #334155; }
+    .node-label { font-size: 12px; font-weight: 700; }
+    .edge-label { font-size: 10px; fill: #334155; paint-order: stroke; stroke: #FFFFFF; stroke-width: 5px; stroke-linejoin: round; }
+    .footer { font-size: 10px; fill: #475569; }
+  </style>
+</defs>
+<rect width="1800" height="1100" fill="#FFFFFF"/>
+<text x="60" y="65" class="figure-title">RA-02 — ADIP Core governed institutional intelligence runtime</text>
+<text x="60" y="96" class="subtitle">adip-core · Show the private access boundary, Next.js application surfaces, governed institutional operating loop, registries, and current JSON persistence.</text>
+<rect x="1530" y="40" width="210" height="32" rx="16" fill="#E8F1FB" stroke="#3973AC"/>
+<text x="1635" y="61" class="badge" text-anchor="middle">IMPLEMENTED + TARGET</text>
+<g>
+  <rect x="60" y="130" width="1680" height="790" rx="14"
+    fill="#FDECEC" fill-opacity="0.16"
+    stroke="#B94A48" stroke-width="2"
+    stroke-dasharray="10 7"/>
+  <text x="78" y="155" class="zone">Restricted access boundary — SSO/MFA target</text>
+</g>
+<g>
+  <rect x="90" y="175" width="1620" height="170" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="108" y="200" class="zone">Experience and API layer</text>
+</g>
+<g>
+  <rect x="90" y="370" width="1620" height="300" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="108" y="395" class="zone">Institutional operating system</text>
+</g>
+<g>
+  <rect x="90" y="695" width="1620" height="190" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="108" y="720" class="zone">Governed state and evidence</text>
+</g>
+<g>
+  <polyline points="265,257 330,250" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="265" y="250" class="edge-label" text-anchor="middle">authenticated interaction</text>
+</g>
+<g>
+  <polyline points="540,250 620,250" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="243" class="edge-label" text-anchor="middle">commands / queries</text>
+</g>
+<g>
+  <polyline points="830,250 920,250" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="830" y="243" class="edge-label" text-anchor="middle">verify session</text>
+</g>
+<g>
+  <polyline points="1100,250 1210,250" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="1100" y="243" class="edge-label" text-anchor="middle">actor context</text>
+</g>
+<g>
+  <polyline points="725,295 725,362.5 267.5,362.5 267.5,430" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="725" y="355.5" class="edge-label" text-anchor="middle">invoke capability</text>
+</g>
+<g>
+  <polyline points="380,474 455,454" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="380" y="467" class="edge-label" text-anchor="middle">coordinate workflow</text>
+</g>
+<g>
+  <polyline points="267.5,518 267.5,526.5 572.5,526.5 572.5,535" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="267.5" y="519.5" class="edge-label" text-anchor="middle">evaluate context</text>
+</g>
+<g>
+  <polyline points="690,454 765,454" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="690" y="447" class="edge-label" text-anchor="middle">candidate action</text>
+</g>
+<g>
+  <polyline points="690,579 765,579" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="690" y="572" class="edge-label" text-anchor="middle">risk / assessment</text>
+</g>
+<g>
+  <polyline points="985,454 1085,485" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="985" y="447" class="edge-label" text-anchor="middle">recommendation</text>
+</g>
+<g>
+  <polyline points="875,535 875,537.5 1180,537.5 1180,540" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="875" y="530.5" class="edge-label" text-anchor="middle">policy constraints</text>
+</g>
+<g>
+  <polyline points="1275,485 1370,474" fill="none" stroke="#8A5A00" stroke-width="2.5"  marker-end="url(#arrow-amber)"/>
+  <text x="1275" y="478" class="edge-label" text-anchor="middle">approved decision</text>
+</g>
+<g>
+  <polyline points="1480,518 1480,536.5 1480,536.5 1480,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1480" y="529.5" class="edge-label" text-anchor="middle">outcome</text>
+</g>
+<g>
+  <polyline points="1480,631 1480,686 267.5,686 267.5,518" fill="none" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="1480" y="679" class="edge-label" text-anchor="middle">learning loop</text>
+</g>
+<g>
+  <polyline points="267.5,518 267.5,634 277.5,634 277.5,750" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="267.5" y="627" class="edge-label" text-anchor="middle">registry reads</text>
+</g>
+<g>
+  <polyline points="572.5,623 572.5,686.5 605,686.5 605,750" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="572.5" y="679.5" class="edge-label" text-anchor="middle">memory read/write</text>
+</g>
+<g>
+  <polyline points="875,623 875,686.5 920,686.5 920,750" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="875" y="679.5" class="edge-label" text-anchor="middle">evidence + lineage</text>
+</g>
+<g>
+  <polyline points="1480,518 1480,634 1235,634 1235,750" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1480" y="627" class="edge-label" text-anchor="middle">atomic persistence</text>
+</g>
+<g>
+  <polyline points="1340,791 1435,791" fill="none" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="1340" y="784" class="edge-label" text-anchor="middle">production migration</text>
+</g>
+<g id="A1" data-role="Actor" data-status="current" data-evidence="README.md, docs/internal-sign-in.md">
+  <title>A1: Internal operator. Evidence: README.md, docs/internal-sign-in.md</title>
+  <rect x="115" y="225" width="150" height="64" rx="12" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/>
+  <text x="190" y="253.5" class="node-label" text-anchor="middle"><tspan x="190" dy="0">Internal</tspan><tspan x="190" dy="17">operator</tspan></text>
+</g>
+<g id="A2" data-role="Process" data-status="current" data-evidence="app//page.tsx">
+  <title>A2: Next.js app surfaces. Evidence: app//page.tsx</title>
+  <rect x="330" y="205" width="210" height="90" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="435" y="255" class="node-label" text-anchor="middle"><tspan x="435" dy="0">Next.js app surfaces</tspan></text>
+</g>
+<g id="A3" data-role="Process" data-status="current" data-evidence="app/api//route.ts">
+  <title>A3: Route handlers. Evidence: app/api//route.ts</title>
+  <rect x="620" y="205" width="210" height="90" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="725" y="255" class="node-label" text-anchor="middle"><tspan x="725" dy="0">Route handlers</tspan></text>
+</g>
+<g id="A4" data-role="Control" data-status="current" data-evidence="modules/auth/session.ts, sessionToken.ts">
+  <title>A4: Session verification. Evidence: modules/auth/session.ts, sessionToken.ts</title>
+  <polygon points="938,212 1082,212 1100,250 1082,288 938,288 920,250" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="1010" y="246.5" class="node-label" text-anchor="middle"><tspan x="1010" dy="0">Session</tspan><tspan x="1010" dy="17">verification</tspan></text>
+</g>
+<g id="A5" data-role="Control" data-status="current" data-evidence="modules/audit/*">
+  <title>A5: Audit service. Evidence: modules/audit/*</title>
+  <polygon points="1228,212 1372,212 1390,250 1372,288 1228,288 1210,250" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="1300" y="255" class="node-label" text-anchor="middle"><tspan x="1300" dy="0">Audit service</tspan></text>
+</g>
+<g id="A6" data-role="Process" data-status="current" data-evidence="modules/institutional-operating-system/operatingLoopOrchestrator.ts">
+  <title>A6: Operating-loop orchestrator. Evidence: modules/institutional-operating-system/operatingLoopOrchestrator.ts</title>
+  <rect x="155" y="430" width="225" height="88" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="267.5" y="470.5" class="node-label" text-anchor="middle"><tspan x="267.5" dy="0">Operating-loop</tspan><tspan x="267.5" dy="17">orchestrator</tspan></text>
+</g>
+<g id="A7" data-role="Process" data-status="current" data-evidence="modules/workflow-intelligence/*, modules/coordination-intelligence/*">
+  <title>A7: Workflow + coordination intelligence. Evidence: modules/workflow-intelligence/*, modules/coordination-intelligence/*</title>
+  <rect x="455" y="410" width="235" height="88" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="572.5" y="450.5" class="node-label" text-anchor="middle"><tspan x="572.5" dy="0">Workflow + coordination</tspan><tspan x="572.5" dy="17">intelligence</tspan></text>
+</g>
+<g id="A8" data-role="Process" data-status="current" data-evidence="modules/assessment-intelligence/*, modules/reasoning-intelligence/*">
+  <title>A8: Assessment + reasoning intelligence. Evidence: modules/assessment-intelligence/*, modules/reasoning-intelligence/*</title>
+  <rect x="455" y="535" width="235" height="88" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="572.5" y="575.5" class="node-label" text-anchor="middle"><tspan x="572.5" dy="0">Assessment + reasoning</tspan><tspan x="572.5" dy="17">intelligence</tspan></text>
+</g>
+<g id="A9" data-role="Process" data-status="current" data-evidence="modules/recommendation-intelligence/*">
+  <title>A9: Recommendation intelligence. Evidence: modules/recommendation-intelligence/*</title>
+  <rect x="765" y="410" width="220" height="88" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="875" y="450.5" class="node-label" text-anchor="middle"><tspan x="875" dy="0">Recommendation</tspan><tspan x="875" dy="17">intelligence</tspan></text>
+</g>
+<g id="A10" data-role="Control" data-status="current" data-evidence="modules/governance-intelligence/*">
+  <title>A10: Governance intelligence. Evidence: modules/governance-intelligence/*</title>
+  <polygon points="783,535 967,535 985,579 967,623 783,623 765,579" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="875" y="584" class="node-label" text-anchor="middle"><tspan x="875" dy="0">Governance intelligence</tspan></text>
+</g>
+<g id="A11" data-role="Decision" data-status="current" data-evidence="modules/decision-registry/*, modules/action-proposal/*">
+  <title>A11: Decision + action proposal. Evidence: modules/decision-registry/*, modules/action-proposal/*</title>
+  <polygon points="1180,430 1275,485 1180,540 1085,485" fill="#FFF4D6" stroke="#B7791F" stroke-width="2"/>
+  <text x="1180" y="481.5" class="node-label" text-anchor="middle"><tspan x="1180" dy="0">Decision + action</tspan><tspan x="1180" dy="17">proposal</tspan></text>
+</g>
+<g id="A12" data-role="Process" data-status="current" data-evidence="modules/product-registry/productCommitService.ts, productRollback.ts">
+  <title>A12: Apply / commit / rollback. Evidence: modules/product-registry/productCommitService.ts, productRollback.ts</title>
+  <rect x="1370" y="430" width="220" height="88" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="1480" y="470.5" class="node-label" text-anchor="middle"><tspan x="1480" dy="0">Apply / commit /</tspan><tspan x="1480" dy="17">rollback</tspan></text>
+</g>
+<g id="A13" data-role="Process" data-status="current" data-evidence="modules/product-learning/*, modules/feedback-signals/*">
+  <title>A13: Learning + feedback. Evidence: modules/product-learning/*, modules/feedback-signals/*</title>
+  <rect x="1370" y="555" width="220" height="76" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="1480" y="598" class="node-label" text-anchor="middle"><tspan x="1480" dy="0">Learning + feedback</tspan></text>
+</g>
+<g id="A14" data-role="Data store" data-status="current" data-evidence="modules/domain-registry/*, product-registry/*, adaptive-policy/*">
+  <title>A14: Domain, product, policy registries. Evidence: modules/domain-registry/*, product-registry/*, adaptive-policy/*</title>
+  <path d="M 155 762 C 155 748, 400 748, 400 762 L 400 820 C 400 834, 155 834, 155 820 Z M 155 762 C 155 776, 400 776, 400 762" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="277.5" y="787.5" class="node-label" text-anchor="middle"><tspan x="277.5" dy="0">Domain, product, policy</tspan><tspan x="277.5" dy="17">registries</tspan></text>
+</g>
+<g id="A15" data-role="Data store" data-status="current" data-evidence="modules/institutional-memory/*">
+  <title>A15: Institutional memory. Evidence: modules/institutional-memory/*</title>
+  <path d="M 500 762 C 500 748, 710 748, 710 762 L 710 820 C 710 834, 500 834, 500 820 Z M 500 762 C 500 776, 710 776, 710 762" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="605" y="796" class="node-label" text-anchor="middle"><tspan x="605" dy="0">Institutional memory</tspan></text>
+</g>
+<g id="A16" data-role="Data store" data-status="current" data-evidence="modules/knowledge-graph/*, registry-governance/*">
+  <title>A16: Knowledge graph + lineage. Evidence: modules/knowledge-graph/*, registry-governance/*</title>
+  <path d="M 815 762 C 815 748, 1025 748, 1025 762 L 1025 820 C 1025 834, 815 834, 815 820 Z M 815 762 C 815 776, 1025 776, 1025 762" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="920" y="787.5" class="node-label" text-anchor="middle"><tspan x="920" dy="0">Knowledge graph +</tspan><tspan x="920" dy="17">lineage</tspan></text>
+</g>
+<g id="A17" data-role="Data store" data-status="current" data-evidence="modules/storage/store.ts, data/">
+  <title>A17: Local JSON runtime store. Evidence: modules/storage/store.ts, data/</title>
+  <path d="M 1130 762 C 1130 748, 1340 748, 1340 762 L 1340 820 C 1340 834, 1130 834, 1130 820 Z M 1130 762 C 1130 776, 1340 776, 1340 762" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="1235" y="787.5" class="node-label" text-anchor="middle"><tspan x="1235" dy="0">Local JSON runtime</tspan><tspan x="1235" dy="17">store</tspan></text>
+</g>
+<g id="A18" data-role="Data store" data-status="target" data-evidence="docs/deployment-topology.md">
+  <title>A18: Managed durable store. Evidence: docs/deployment-topology.md</title>
+  <path d="M 1435 762 C 1435 748, 1645 748, 1645 762 L 1645 820 C 1645 834, 1435 834, 1435 820 Z M 1435 762 C 1435 776, 1645 776, 1645 762" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2" stroke-dasharray="10 7"/>
+  <text x="1540" y="787.5" class="node-label" text-anchor="middle"><tspan x="1540" dy="0">Managed durable store</tspan><tspan x="1540" dy="17">(target)</tspan></text>
+</g>
+<g transform="translate(60 982)">
+  <rect x="0" y="0" width="920" height="70" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="18" y="17" width="54" height="24" rx="6" fill="#E8F1FB" stroke="#3973AC"/>
+  <text x="82" y="33" class="footer">Process</text>
+  <ellipse cx="170" cy="22" rx="27" ry="6" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <rect x="143" y="22" width="54" height="18" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <text x="207" y="33" class="footer">Evidence</text>
+  <polygon points="300,16 322,29 300,42 278,29" fill="#FFF4D6" stroke="#B7791F"/>
+  <text x="332" y="33" class="footer">Decision</text>
+  <line x1="412" y1="29" x2="478" y2="29" stroke="#3973AC" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="490" y="33" class="footer">Primary flow</text>
+  <line x1="585" y1="29" x2="651" y2="29" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="662" y="33" class="footer">Feedback</text>
+</g>
+<g transform="translate(1010 982)">
+  <text x="0" y="15" class="footer">Evidence basis: README.md, docs/internal-sign-in.md, app//page.tsx, app/api//route.ts</text>
+  <text x="0" y="34" class="footer">Solid = current/evidenced; dashed node = target/recommended.</text>
+  <text x="0" y="51" class="footer">RA-02 · revision 2026-07-27</text>
+</g>
+</svg>

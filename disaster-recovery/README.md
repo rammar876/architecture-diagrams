@@ -24,3 +24,13 @@ It should help readers understand how business continuity is protected and verif
 ## Use Guidance
 
 Use this family when the visual needs to show failover, failback, or recovery confidence.
+
+<!-- reference-architecture-inventory:start -->
+
+## Repository reference architectures
+
+- **RA-10 — Disaster Recovery Governance Framework:** Logical [SVG](../exports/reference-architectures/ra-10-dr-governance-framework-disaster-recovery-governance-framework.svg) · [PNG](../exports/reference-architectures/ra-10-dr-governance-framework-disaster-recovery-governance-framework.png) · [PDF](../exports/reference-architectures/ra-10-dr-governance-framework-disaster-recovery-governance-framework.pdf) · [Draw.io](../source-files/reference-architectures/ra-10-dr-governance-framework-disaster-recovery-governance-framework.drawio)
+
+See the [complete inventory](../evidence/reference-architecture-inventory.md).
+
+<!-- reference-architecture-inventory:end -->

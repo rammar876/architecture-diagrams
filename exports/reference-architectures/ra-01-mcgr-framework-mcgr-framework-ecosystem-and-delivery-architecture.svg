@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+<title id="title">RA-01: MCGR Framework ecosystem and delivery architecture</title>
+<desc id="desc">Show MCGR as the portfolio hub, the seven governance dimensions, the executable starter kit, public site, knowledge assets, and related repositories.</desc>
+<metadata id="drawio-source" data-encoding="base64">PG14ZmlsZSBob3N0PSJhcHAuZGlhZ3JhbXMubmV0IiBtb2RpZmllZD0iMjAyNi0wNy0yN1QwMDowMDowMC4wMDBaIiBhZ2VudD0iQ29kZXggcmVmZXJlbmNlIGFyY2hpdGVjdHVyZSBnZW5lcmF0b3IiIHZlcnNpb249IjI0LjcuMTciPgo8ZGlhZ3JhbSBpZD0iUkEtMDEiIG5hbWU9IlJBLTAxIj4KPG14R3JhcGhNb2RlbCBkeD0iMTgwMCIgZHk9IjExMDAiIGdyaWQ9IjEiIGdyaWRTaXplPSIxMCIgZ3VpZGVzPSIxIiB0b29sdGlwcz0iMSIgY29ubmVjdD0iMSIgYXJyb3dzPSIxIiBmb2xkPSIxIiBwYWdlPSIxIiBwYWdlU2NhbGU9IjEiIHBhZ2VXaWR0aD0iMTgwMCIgcGFnZUhlaWdodD0iMTEwMCIgYmFja2dyb3VuZD0iI0ZGRkZGRiIgbWF0aD0iMCIgc2hhZG93PSIwIj4KPHJvb3Q+PG14Q2VsbCBpZD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLXBhZ2UiIHZhbHVlPSIwMC1wYWdlIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci16b25lcyIgdmFsdWU9IjEwLXpvbmVzIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1ub2RlcyIgdmFsdWU9IjIwLW5vZGVzIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1wcmltYXJ5IiB2YWx1ZT0iMzAtcHJpbWFyeS1mbG93cyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItY29udHJvbCIgdmFsdWU9IjQwLWNvbnRyb2wtZmVlZGJhY2siIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWJvdW5kYXJ5IiB2YWx1ZT0iNTAtdHJ1c3QtYm91bmRhcmllcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItYW5ub3RhdGlvbnMiIHZhbHVlPSI2MC1hbm5vdGF0aW9ucyIgcGFyZW50PSIwIi8+CjxteENlbGwgaWQ9InBhZ2UtYmFja2dyb3VuZCIgdmFsdWU9IiIgc3R5bGU9InNoYXBlPXJlY3RhbmdsZTtmaWxsQ29sb3I9I0ZGRkZGRjtzdHJva2VDb2xvcj1ub25lO2xvY2tlZD0xOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLXBhZ2UiPjxteEdlb21ldHJ5IHg9IjAiIHk9IjAiIHdpZHRoPSIxODAwIiBoZWlnaHQ9IjExMDAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IloxIiB2YWx1ZT0iQXVkaWVuY2UgYW5kIGVudHJ5IHBvaW50cyIgc3R5bGU9InN3aW1sYW5lO2hvcml6b250YWw9MTtzdGFydFNpemU9MzQ7cm91bmRlZD0xO2ZpbGxDb2xvcj1ub25lO3N0cm9rZUNvbG9yPSNBQUIyQkQ7ZGFzaGVkPTA7bG9ja2VkPTE7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItem9uZXMiPjxteEdlb21ldHJ5IHg9IjYwIiB5PSIxMzAiIHdpZHRoPSIxNjgwIiBoZWlnaHQ9IjEyNSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iWjIiIHZhbHVlPSJNQ0dSIGV4cGVyaWVuY2UgYW5kIGV4ZWN1dGFibGUgYXNzZXRzIiBzdHlsZT0ic3dpbWxhbmU7aG9yaXpvbnRhbD0xO3N0YXJ0U2l6ZT0zNDtyb3VuZGVkPTE7ZmlsbENvbG9yPW5vbmU7c3Ryb2tlQ29sb3I9I0FBQjJCRDtkYXNoZWQ9MDtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci16b25lcyI+PG14R2VvbWV0cnkgeD0iNjAiIHk9IjI4MCIgd2lkdGg9IjE2ODAiIGhlaWdodD0iMTgwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJaMyIgdmFsdWU9IlVuaWZpZWQgZ292ZXJuYW5jZSBvcGVyYXRpbmcgbW9kZWwiIHN0eWxlPSJzd2ltbGFuZTtob3Jpem9udGFsPTE7c3RhcnRTaXplPTM0O3JvdW5kZWQ9MTtmaWxsQ29sb3I9bm9uZTtzdHJva2VDb2xvcj0jQUFCMkJEO2Rhc2hlZD0wO2xvY2tlZD0xOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLXpvbmVzIj48bXhHZW9tZXRyeSB4PSI2MCIgeT0iNDg1IiB3aWR0aD0iMTY4MCIgaGVpZ2h0PSIyMzUiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ilo0IiB2YWx1ZT0iRWNvc3lzdGVtIHJlcG9zaXRvcmllcyBhbmQgZXZpZGVuY2UiIHN0eWxlPSJzd2ltbGFuZTtob3Jpem9udGFsPTE7c3RhcnRTaXplPTM0O3JvdW5kZWQ9MTtmaWxsQ29sb3I9bm9uZTtzdHJva2VDb2xvcj0jQUFCMkJEO2Rhc2hlZD0wO2xvY2tlZD0xOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLXpvbmVzIj48bXhHZW9tZXRyeSB4PSI2MCIgeT0iNzQ1IiB3aWR0aD0iMTY4MCIgaGVpZ2h0PSIxOTUiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxLTEtMSIgdmFsdWU9ImV4cGxvcmUgZnJhbWV3b3JrIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0xIiB0YXJnZXQ9Ik0yIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTItMS0xIiB2YWx1ZT0ibGlua2VkIGd1aWRhbmNlIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0yIiB0YXJnZXQ9Ik0zIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTMtMS0xIiB2YWx1ZT0iZG93bmxvYWQgLyBydW4iIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iTTIiIHRhcmdldD0iTTQiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNC0xLTEiIHZhbHVlPSJhc3Nlc3NtZW50IHJlc3VsdHMiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iTTQiIHRhcmdldD0iTTUiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNS0xLTEiIHZhbHVlPSJyZXNlYXJjaCBuYXJyYXRpdmUiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iTTMiIHRhcmdldD0iTTYiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNi0xLTEiIHZhbHVlPSJvdXRjb21lIGV2aWRlbmNlIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik01IiB0YXJnZXQ9Ik02Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTfigJNFMTMtMS0xIiB2YWx1ZT0iZnJhbWV3b3JrIGRlZmluaXRpb25zIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0zIiB0YXJnZXQ9Ik03Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTfigJNFMTMtMS0yIiB2YWx1ZT0iZnJhbWV3b3JrIGRlZmluaXRpb25zIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0zIiB0YXJnZXQ9Ik04Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTfigJNFMTMtMS0zIiB2YWx1ZT0iZnJhbWV3b3JrIGRlZmluaXRpb25zIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0zIiB0YXJnZXQ9Ik05Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTfigJNFMTMtMS00IiB2YWx1ZT0iZnJhbWV3b3JrIGRlZmluaXRpb25zIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0zIiB0YXJnZXQ9Ik0xMCI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkU34oCTRTEzLTEtNSIgdmFsdWU9ImZyYW1ld29yayBkZWZpbml0aW9ucyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJNMyIgdGFyZ2V0PSJNMTEiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFN+KAk0UxMy0xLTYiIHZhbHVlPSJmcmFtZXdvcmsgZGVmaW5pdGlvbnMiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iTTMiIHRhcmdldD0iTTEyIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTfigJNFMTMtMS03IiB2YWx1ZT0iZnJhbWV3b3JrIGRlZmluaXRpb25zIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0zIiB0YXJnZXQ9Ik0xMyI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxNC0xLTEiIHZhbHVlPSJjb3JlIG1vZGVsIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik03IiB0YXJnZXQ9Ik0xNCI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxNS0xLTEiIHZhbHVlPSJjb3JlIG1vZGVsIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik04IiB0YXJnZXQ9Ik0xNCI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxNi0xLTEiIHZhbHVlPSJjb3JlIG1vZGVsIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik05IiB0YXJnZXQ9Ik0xNCI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxNy0xLTEiIHZhbHVlPSJhcHBsaWVkIG1vZGVsIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0xMCIgdGFyZ2V0PSJNMTUiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMTgtMS0xIiB2YWx1ZT0iYXBwbGllZCBtb2RlbCIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJNMTEiIHRhcmdldD0iTTE1Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTE5LTEtMSIgdmFsdWU9Imtub3dsZWRnZSAvIGNvbnRyb2xzIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0xMiIgdGFyZ2V0PSJNMTYiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMjAtMS0xIiB2YWx1ZT0iZXhlY3V0aXZlIGtub3dsZWRnZSIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJNMTMiIHRhcmdldD0iTTE2Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTIxLTEtMSIgdmFsdWU9InZpc3VhbCBzb3VyY2VzIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ik0xNCIgdGFyZ2V0PSJNMTciPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMjItMS0xIiB2YWx1ZT0idmlzdWFsIHNvdXJjZXMiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iTTE1IiB0YXJnZXQ9Ik0xNyI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUyMy0xLTEiIHZhbHVlPSJ2aXN1YWwgc291cmNlcyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJNMTYiIHRhcmdldD0iTTE3Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTI0LTEtMSIgdmFsdWU9InB1Ymxpc2hlZCBhc3NldHMiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iTTE3IiB0YXJnZXQ9Ik0xOCI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUyNS0xLTEiIHZhbHVlPSJleGVjdXRpdmUgZmVlZGJhY2siIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jNzQ1MUE2O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTE7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1jb250cm9sIiBzb3VyY2U9Ik0xOCIgdGFyZ2V0PSJNMTMiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNMSIgdmFsdWU9IkV4ZWN1dGl2ZSAvIGFyY2hpdGVjdCAvIG9wZXJhdG9yIiBldmlkZW5jZT0iUkVBRE1FLm1kIiByb2xlPSJBY3RvciIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTY7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0Y1RjdGQTtzdHJva2VDb2xvcj0jNUY2QjdBO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjEyMCIgeT0iMTY1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjY0IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNMiIgdmFsdWU9IlB1YmxpYyBNQ0dSIHNpdGUiIGV2aWRlbmNlPSJhcHAvbWNnci1mcmFtZXdvcmsvIiByb2xlPSJQcm9jZXNzIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJyb3VuZGVkPTE7YXJjU2l6ZT0xMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iMTIwIiB5PSIzMzAiIHdpZHRoPSIyMjAiIGhlaWdodD0iODIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ik0zIiB2YWx1ZT0iRnJhbWV3b3JrIGRvY3VtZW50YXRpb24iIGV2aWRlbmNlPSJkb2NzLyoiIHJvbGU9IkFydGlmYWN0IiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJzaGFwZT1kb2N1bWVudDtib3VuZGVkTGJsPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0YzRUJGQTtzdHJva2VDb2xvcj0jNzQ1MUE2O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjQzMCIgeT0iMzMwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjgyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNNCIgdmFsdWU9IkVudGVycHJpc2Ugc3RhcnRlciBraXQgYXNzZXNzb3IiIGV2aWRlbmNlPSJzdGFydGVyLWtpdC9tY2dyLWVudGVycHJpc2Utc3RhcnRlci1raXQiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI3NDAiIHk9IjMzMCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSI4MiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iTTUiIHZhbHVlPSJKU09OIHJlbWVkaWF0aW9uIHJlcG9ydCIgZXZpZGVuY2U9InN0YXJ0ZXIta2l0IG91dHB1dCBjb250cmFjdCIgcm9sZT0iQXJ0aWZhY3QiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InNoYXBlPWRvY3VtZW50O2JvdW5kZWRMYmw9MTt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRjNFQkZBO3N0cm9rZUNvbG9yPSM3NDUxQTY7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iMTA4MCIgeT0iMzMwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjgyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNNiIgdmFsdWU9IlB1YmxpY2F0aW9uIC8gcmVzZWFyY2ggYXNzZXRzIiBldmlkZW5jZT0icHVibGljYXRpb25zLywgcGFwZXIvLCBldmlkZW5jZS8iIHJvbGU9IkFydGlmYWN0IiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJzaGFwZT1kb2N1bWVudDtib3VuZGVkTGJsPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0YzRUJGQTtzdHJva2VDb2xvcj0jNzQ1MUE2O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjEzOTAiIHk9IjMzMCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSI4MiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iTTciIHZhbHVlPSJHb3Zlcm5hbmNlIiBldmlkZW5jZT0iZG9jcy9nb3Zlcm5hbmNlLW1vZGVsLm1kIiByb2xlPSJDb250cm9sIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJzaGFwZT1oZXhhZ29uO3BlcmltZXRlcj1oZXhhZ29uUGVyaW1ldGVyMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRkRFQ0VDO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iOTAiIHk9IjU1NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI3NiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iTTgiIHZhbHVlPSJSZWxpYWJpbGl0eSIgZXZpZGVuY2U9Im1vZGVscy8qLCBzY29yZWNhcmRzLyoiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIzMTUiIHk9IjU1NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI3NiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iTTkiIHZhbHVlPSJSZXNpbGllbmNlIiBldmlkZW5jZT0iRFIgYWxpZ25tZW50IGRvY3MiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI1NDAiIHk9IjU1NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI3NiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iTTEwIiB2YWx1ZT0iRmluT3BzIiBldmlkZW5jZT0iRmluT3BzIGludGVncmF0aW9uIGRvY3MiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI3NjUiIHk9IjU1NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI3NiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iTTExIiB2YWx1ZT0iT2JzZXJ2YWJpbGl0eSIgZXZpZGVuY2U9Im9ic2VydmFiaWxpdHkgZG9jcyIgcm9sZT0iUHJvY2VzcyIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9Ijk5MCIgeT0iNTU1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9Ijc2IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNMTIiIHZhbHVlPSJDb21wbGlhbmNlIiBldmlkZW5jZT0iY29tcGxpYW5jZSBhbGlnbm1lbnQiIHJvbGU9IkNvbnRyb2wiIHN0YXR1cz0iY3VycmVudCIgc3R5bGU9InNoYXBlPWhleGFnb247cGVyaW1ldGVyPWhleGFnb25QZXJpbWV0ZXIyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGREVDRUM7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMjE1IiB5PSI1NTUiIHdpZHRoPSIxOTAiIGhlaWdodD0iNzYiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ik0xMyIgdmFsdWU9IkV4ZWN1dGl2ZSBnb3Zlcm5hbmNlIiBldmlkZW5jZT0ibWF0dXJpdHkgYW5kIHJvYWRtYXBzIiByb2xlPSJIdW1hbiBhcHByb3ZhbCIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTI7c3Ryb2tlV2lkdGg9Mzt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRkZGNEQ2O3N0cm9rZUNvbG9yPSM4QTVBMDA7c3Ryb2tlV2lkdGg9MztkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iMTQ0MCIgeT0iNTU1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9Ijc2IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNMTQiIHZhbHVlPSJDb3JlIGZyYW1ld29yayByZXBvc2l0b3JpZXMiIGV2aWRlbmNlPSJSRUFETUUgZWNvc3lzdGVtIG1hcCIgcm9sZT0iRXh0ZXJuYWwgc3lzdGVtIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJyb3VuZGVkPTA7ZG91YmxlPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0Y1RjdGQTtzdHJva2VDb2xvcj0jNUY2QjdBO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjExMCIgeT0iODAwIiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjgyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNMTUiIHZhbHVlPSJBcHBsaWVkIG9wZXJhdGluZyByZXBvc2l0b3JpZXMiIGV2aWRlbmNlPSJSRUFETUUgZWNvc3lzdGVtIG1hcCIgcm9sZT0iRXh0ZXJuYWwgc3lzdGVtIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJyb3VuZGVkPTA7ZG91YmxlPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0Y1RjdGQTtzdHJva2VDb2xvcj0jNUY2QjdBO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjQ1NSIgeT0iODAwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjgyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNMTYiIHZhbHVlPSJTdXBwb3J0aW5nIGtub3dsZWRnZSByZXBvc2l0b3JpZXMiIGV2aWRlbmNlPSJSRUFETUUgZWNvc3lzdGVtIG1hcCIgcm9sZT0iRXh0ZXJuYWwgc3lzdGVtIiBzdGF0dXM9ImN1cnJlbnQiIHN0eWxlPSJyb3VuZGVkPTA7ZG91YmxlPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0Y1RjdGQTtzdHJva2VDb2xvcj0jNUY2QjdBO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjgxMCIgeT0iODAwIiB3aWR0aD0iMjc1IiBoZWlnaHQ9IjgyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJNMTciIHZhbHVlPSJBcmNoaXRlY3R1cmUgZGlhZ3JhbXMiIGV2aWRlbmNlPSJzaWJsaW5nIHJlcG9zaXRvcnkiIHJvbGU9IkV4dGVybmFsIHN5c3RlbSIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0wO2RvdWJsZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGNUY3RkE7c3Ryb2tlQ29sb3I9IzVGNkI3QTtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMTgwIiB5PSI4MDAiIHdpZHRoPSIyMjAiIGhlaWdodD0iODIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ik0xOCIgdmFsdWU9IldlYnNpdGUgLyBwYXBlciAvIGFkdmlzb3J5IHJldXNlIiBldmlkZW5jZT0iUkVBRE1FIHB1cnBvc2UiIHJvbGU9IkV4dGVybmFsIHN5c3RlbSIgc3RhdHVzPSJjdXJyZW50IiBzdHlsZT0icm91bmRlZD0wO2RvdWJsZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGNUY3RkE7c3Ryb2tlQ29sb3I9IzVGNkI3QTtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxNDkwIiB5PSI4MDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iODIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtdGl0bGUiIHZhbHVlPSJSQS0wMSDigJQgTUNHUiBGcmFtZXdvcmsgZWNvc3lzdGVtIGFuZCBkZWxpdmVyeSBhcmNoaXRlY3R1cmUiIHN0eWxlPSJ0ZXh0O2h0bWw9MTthbGlnbj1sZWZ0O3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MjQ7Zm9udFN0eWxlPTE7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjYwIiB5PSIzNCIgd2lkdGg9IjEzMDAiIGhlaWdodD0iNDIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtc3VidGl0bGUiIHZhbHVlPSJNQ0dSLUZyYW1ld29yayDCtyBTaG93IE1DR1IgYXMgdGhlIHBvcnRmb2xpbyBodWIsIHRoZSBzZXZlbiBnb3Zlcm5hbmNlIGRpbWVuc2lvbnMsIHRoZSBleGVjdXRhYmxlIHN0YXJ0ZXIga2l0LCBwdWJsaWMgc2l0ZSwga25vd2xlZGdlIGFzc2V0cywgYW5kIHJlbGF0ZWQgcmVwb3NpdG9yaWVzLiIgc3R5bGU9InRleHQ7aHRtbD0xO2FsaWduPWxlZnQ7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMztmb250Q29sb3I9IzQ3NTU2OTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1hbm5vdGF0aW9ucyI+PG14R2VvbWV0cnkgeD0iNjAiIHk9Ijc4IiB3aWR0aD0iMTQ1MCIgaGVpZ2h0PSIyOCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+CjxteENlbGwgaWQ9ImZpZ3VyZS1iYWRnZSIgdmFsdWU9IklNUExFTUVOVEVEICsgVEFSR0VUIiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9NTA7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMTtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLWFubm90YXRpb25zIj48bXhHZW9tZXRyeSB4PSIxNTMwIiB5PSI0MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIzMiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PC9yb290Pgo8L214R3JhcGhNb2RlbD4KPC9kaWFncmFtPgo8L214ZmlsZT4=</metadata>
+<defs>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3973AC"/></marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#B94A48" stroke-width="1.5"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7451A6"/></marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8A5A00"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+    .figure-title { font-size: 24px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #475569; }
+    .badge { font-size: 11px; font-weight: 700; letter-spacing: .6px; }
+    .zone { font-size: 14px; font-weight: 700; fill: #334155; }
+    .node-label { font-size: 12px; font-weight: 700; }
+    .edge-label { font-size: 10px; fill: #334155; paint-order: stroke; stroke: #FFFFFF; stroke-width: 5px; stroke-linejoin: round; }
+    .footer { font-size: 10px; fill: #475569; }
+  </style>
+</defs>
+<rect width="1800" height="1100" fill="#FFFFFF"/>
+<text x="60" y="65" class="figure-title">RA-01 — MCGR Framework ecosystem and delivery architecture</text>
+<text x="60" y="96" class="subtitle">MCGR-Framework · Show MCGR as the portfolio hub, the seven governance dimensions, the executable starter kit, public site, knowledge assets, and related repositories.</text>
+<rect x="1530" y="40" width="210" height="32" rx="16" fill="#E8F1FB" stroke="#3973AC"/>
+<text x="1635" y="61" class="badge" text-anchor="middle">IMPLEMENTED + TARGET</text>
+<g>
+  <rect x="60" y="130" width="1680" height="125" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="78" y="155" class="zone">Audience and entry points</text>
+</g>
+<g>
+  <rect x="60" y="280" width="1680" height="180" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="78" y="305" class="zone">MCGR experience and executable assets</text>
+</g>
+<g>
+  <rect x="60" y="485" width="1680" height="235" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="78" y="510" class="zone">Unified governance operating model</text>
+</g>
+<g>
+  <rect x="60" y="745" width="1680" height="195" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="78" y="770" class="zone">Ecosystem repositories and evidence</text>
+</g>
+<g>
+  <polyline points="235,229 235,279.5 230,279.5 230,330" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="235" y="272.5" class="edge-label" text-anchor="middle">explore framework</text>
+</g>
+<g>
+  <polyline points="340,371 430,371" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="340" y="364" class="edge-label" text-anchor="middle">linked guidance</text>
+</g>
+<g>
+  <polyline points="340,371 740,371" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="340" y="364" class="edge-label" text-anchor="middle">download / run</text>
+</g>
+<g>
+  <polyline points="980,371 1080,371" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="980" y="364" class="edge-label" text-anchor="middle">assessment results</text>
+</g>
+<g>
+  <polyline points="650,371 1390,371" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="650" y="364" class="edge-label" text-anchor="middle">research narrative</text>
+</g>
+<g>
+  <polyline points="1300,371 1390,371" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1300" y="364" class="edge-label" text-anchor="middle">outcome evidence</text>
+</g>
+<g>
+  <polyline points="540,412 540,483.5 185,483.5 185,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="476.5" class="edge-label" text-anchor="middle">framework definitions</text>
+</g>
+<g>
+  <polyline points="540,412 540,483.5 410,483.5 410,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="476.5" class="edge-label" text-anchor="middle">framework definitions</text>
+</g>
+<g>
+  <polyline points="540,412 540,483.5 635,483.5 635,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="476.5" class="edge-label" text-anchor="middle">framework definitions</text>
+</g>
+<g>
+  <polyline points="540,412 540,483.5 860,483.5 860,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="476.5" class="edge-label" text-anchor="middle">framework definitions</text>
+</g>
+<g>
+  <polyline points="540,412 540,483.5 1085,483.5 1085,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="476.5" class="edge-label" text-anchor="middle">framework definitions</text>
+</g>
+<g>
+  <polyline points="540,412 540,483.5 1310,483.5 1310,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="476.5" class="edge-label" text-anchor="middle">framework definitions</text>
+</g>
+<g>
+  <polyline points="540,412 540,483.5 1535,483.5 1535,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="540" y="476.5" class="edge-label" text-anchor="middle">framework definitions</text>
+</g>
+<g>
+  <polyline points="185,631 185,715.5 235,715.5 235,800" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="185" y="708.5" class="edge-label" text-anchor="middle">core model</text>
+</g>
+<g>
+  <polyline points="410,631 410,715.5 235,715.5 235,800" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="410" y="708.5" class="edge-label" text-anchor="middle">core model</text>
+</g>
+<g>
+  <polyline points="635,631 635,715.5 235,715.5 235,800" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="635" y="708.5" class="edge-label" text-anchor="middle">core model</text>
+</g>
+<g>
+  <polyline points="860,631 860,715.5 585,715.5 585,800" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="860" y="708.5" class="edge-label" text-anchor="middle">applied model</text>
+</g>
+<g>
+  <polyline points="1085,631 1085,715.5 585,715.5 585,800" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1085" y="708.5" class="edge-label" text-anchor="middle">applied model</text>
+</g>
+<g>
+  <polyline points="1310,631 1310,715.5 947.5,715.5 947.5,800" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1310" y="708.5" class="edge-label" text-anchor="middle">knowledge / controls</text>
+</g>
+<g>
+  <polyline points="1535,631 1535,715.5 947.5,715.5 947.5,800" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1535" y="708.5" class="edge-label" text-anchor="middle">executive knowledge</text>
+</g>
+<g>
+  <polyline points="360,841 1180,841" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="360" y="834" class="edge-label" text-anchor="middle">visual sources</text>
+</g>
+<g>
+  <polyline points="715,841 1180,841" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="715" y="834" class="edge-label" text-anchor="middle">visual sources</text>
+</g>
+<g>
+  <polyline points="1085,841 1180,841" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1085" y="834" class="edge-label" text-anchor="middle">visual sources</text>
+</g>
+<g>
+  <polyline points="1400,841 1490,841" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1400" y="834" class="edge-label" text-anchor="middle">published assets</text>
+</g>
+<g>
+  <polyline points="1590,882 1590,937 1535,937 1535,631" fill="none" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="1590" y="930" class="edge-label" text-anchor="middle">executive feedback</text>
+</g>
+<g id="M1" data-role="Actor" data-status="current" data-evidence="README.md">
+  <title>M1: Executive / architect / operator. Evidence: README.md</title>
+  <rect x="120" y="165" width="230" height="64" rx="12" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/>
+  <text x="235" y="193.5" class="node-label" text-anchor="middle"><tspan x="235" dy="0">Executive / architect /</tspan><tspan x="235" dy="17">operator</tspan></text>
+</g>
+<g id="M2" data-role="Process" data-status="current" data-evidence="app/mcgr-framework/">
+  <title>M2: Public MCGR site. Evidence: app/mcgr-framework/</title>
+  <rect x="120" y="330" width="220" height="82" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="230" y="376" class="node-label" text-anchor="middle"><tspan x="230" dy="0">Public MCGR site</tspan></text>
+</g>
+<g id="M3" data-role="Artifact" data-status="current" data-evidence="docs/*">
+  <title>M3: Framework documentation. Evidence: docs/*</title>
+  <path d="M 430 330 H 650 V 398 C 615 382, 465 414, 430 398 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="540" y="376" class="node-label" text-anchor="middle"><tspan x="540" dy="0">Framework documentation</tspan></text>
+</g>
+<g id="M4" data-role="Process" data-status="current" data-evidence="starter-kit/mcgr-enterprise-starter-kit">
+  <title>M4: Enterprise starter kit assessor. Evidence: starter-kit/mcgr-enterprise-starter-kit</title>
+  <rect x="740" y="330" width="240" height="82" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="860" y="367.5" class="node-label" text-anchor="middle"><tspan x="860" dy="0">Enterprise starter kit</tspan><tspan x="860" dy="17">assessor</tspan></text>
+</g>
+<g id="M5" data-role="Artifact" data-status="current" data-evidence="starter-kit output contract">
+  <title>M5: JSON remediation report. Evidence: starter-kit output contract</title>
+  <path d="M 1080 330 H 1300 V 398 C 1265 382, 1115 414, 1080 398 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="1190" y="376" class="node-label" text-anchor="middle"><tspan x="1190" dy="0">JSON remediation report</tspan></text>
+</g>
+<g id="M6" data-role="Artifact" data-status="current" data-evidence="publications/, paper/, evidence/">
+  <title>M6: Publication / research assets. Evidence: publications/, paper/, evidence/</title>
+  <path d="M 1390 330 H 1610 V 398 C 1575 382, 1425 414, 1390 398 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="1500" y="367.5" class="node-label" text-anchor="middle"><tspan x="1500" dy="0">Publication / research</tspan><tspan x="1500" dy="17">assets</tspan></text>
+</g>
+<g id="M7" data-role="Control" data-status="current" data-evidence="docs/governance-model.md">
+  <title>M7: Governance. Evidence: docs/governance-model.md</title>
+  <polygon points="108,555 262,555 280,593 262,631 108,631 90,593" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="185" y="598" class="node-label" text-anchor="middle"><tspan x="185" dy="0">Governance</tspan></text>
+</g>
+<g id="M8" data-role="Process" data-status="current" data-evidence="models/*, scorecards/*">
+  <title>M8: Reliability. Evidence: models/*, scorecards/*</title>
+  <rect x="315" y="555" width="190" height="76" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="410" y="598" class="node-label" text-anchor="middle"><tspan x="410" dy="0">Reliability</tspan></text>
+</g>
+<g id="M9" data-role="Process" data-status="current" data-evidence="DR alignment docs">
+  <title>M9: Resilience. Evidence: DR alignment docs</title>
+  <rect x="540" y="555" width="190" height="76" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="635" y="598" class="node-label" text-anchor="middle"><tspan x="635" dy="0">Resilience</tspan></text>
+</g>
+<g id="M10" data-role="Process" data-status="current" data-evidence="FinOps integration docs">
+  <title>M10: FinOps. Evidence: FinOps integration docs</title>
+  <rect x="765" y="555" width="190" height="76" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="860" y="598" class="node-label" text-anchor="middle"><tspan x="860" dy="0">FinOps</tspan></text>
+</g>
+<g id="M11" data-role="Process" data-status="current" data-evidence="observability docs">
+  <title>M11: Observability. Evidence: observability docs</title>
+  <rect x="990" y="555" width="190" height="76" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="1085" y="598" class="node-label" text-anchor="middle"><tspan x="1085" dy="0">Observability</tspan></text>
+</g>
+<g id="M12" data-role="Control" data-status="current" data-evidence="compliance alignment">
+  <title>M12: Compliance. Evidence: compliance alignment</title>
+  <polygon points="1233,555 1387,555 1405,593 1387,631 1233,631 1215,593" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="1310" y="598" class="node-label" text-anchor="middle"><tspan x="1310" dy="0">Compliance</tspan></text>
+</g>
+<g id="M13" data-role="Human approval" data-status="current" data-evidence="maturity and roadmaps">
+  <title>M13: Executive governance. Evidence: maturity and roadmaps</title>
+  <rect x="1440" y="555" width="190" height="76" rx="12" fill="#FFF4D6" stroke="#8A5A00" stroke-width="3"/>
+  <text x="1535" y="598" class="node-label" text-anchor="middle"><tspan x="1535" dy="0">Executive governance</tspan></text>
+</g>
+<g id="M14" data-role="External system" data-status="current" data-evidence="README ecosystem map">
+  <title>M14: Core framework repositories. Evidence: README ecosystem map</title>
+  <rect x="110" y="800" width="250" height="82" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="116" y="806" width="238" height="70" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="235" y="846" class="node-label" text-anchor="middle"><tspan x="235" dy="0">Core framework repositories</tspan></text>
+</g>
+<g id="M15" data-role="External system" data-status="current" data-evidence="README ecosystem map">
+  <title>M15: Applied operating repositories. Evidence: README ecosystem map</title>
+  <rect x="455" y="800" width="260" height="82" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="461" y="806" width="248" height="70" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="585" y="837.5" class="node-label" text-anchor="middle"><tspan x="585" dy="0">Applied operating</tspan><tspan x="585" dy="17">repositories</tspan></text>
+</g>
+<g id="M16" data-role="External system" data-status="current" data-evidence="README ecosystem map">
+  <title>M16: Supporting knowledge repositories. Evidence: README ecosystem map</title>
+  <rect x="810" y="800" width="275" height="82" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="816" y="806" width="263" height="70" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="947.5" y="837.5" class="node-label" text-anchor="middle"><tspan x="947.5" dy="0">Supporting knowledge</tspan><tspan x="947.5" dy="17">repositories</tspan></text>
+</g>
+<g id="M17" data-role="External system" data-status="current" data-evidence="sibling repository">
+  <title>M17: Architecture diagrams. Evidence: sibling repository</title>
+  <rect x="1180" y="800" width="220" height="82" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="1186" y="806" width="208" height="70" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="1290" y="846" class="node-label" text-anchor="middle"><tspan x="1290" dy="0">Architecture diagrams</tspan></text>
+</g>
+<g id="M18" data-role="External system" data-status="current" data-evidence="README purpose">
+  <title>M18: Website / paper / advisory reuse. Evidence: README purpose</title>
+  <rect x="1490" y="800" width="200" height="82" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="1496" y="806" width="188" height="70" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="1590" y="837.5" class="node-label" text-anchor="middle"><tspan x="1590" dy="0">Website / paper /</tspan><tspan x="1590" dy="17">advisory reuse</tspan></text>
+</g>
+<g transform="translate(60 982)">
+  <rect x="0" y="0" width="920" height="70" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="18" y="17" width="54" height="24" rx="6" fill="#E8F1FB" stroke="#3973AC"/>
+  <text x="82" y="33" class="footer">Process</text>
+  <ellipse cx="170" cy="22" rx="27" ry="6" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <rect x="143" y="22" width="54" height="18" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <text x="207" y="33" class="footer">Evidence</text>
+  <polygon points="300,16 322,29 300,42 278,29" fill="#FFF4D6" stroke="#B7791F"/>
+  <text x="332" y="33" class="footer">Decision</text>
+  <line x1="412" y1="29" x2="478" y2="29" stroke="#3973AC" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="490" y="33" class="footer">Primary flow</text>
+  <line x1="585" y1="29" x2="651" y2="29" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="662" y="33" class="footer">Feedback</text>
+</g>
+<g transform="translate(1010 982)">
+  <text x="0" y="15" class="footer">Evidence basis: README.md, app/mcgr-framework/, docs/*, starter-kit/mcgr-enterprise-starter-kit</text>
+  <text x="0" y="34" class="footer">Solid = current/evidenced; dashed node = target/recommended.</text>
+  <text x="0" y="51" class="footer">RA-01 · revision 2026-07-27</text>
+</g>
+</svg>

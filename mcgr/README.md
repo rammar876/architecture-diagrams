@@ -45,3 +45,13 @@ Use this family for the diagrams that define the core MCGR story and its related
 | Ecosystem | What connects to it? | Ecosystem map |
 | Reuse | Where does it appear? | Website and repo references |
 | Publication | What gets shipped? | SVG / PNG / PDF exports |
+
+<!-- reference-architecture-inventory:start -->
+
+## Repository reference architectures
+
+- **RA-01 — MCGR Framework ecosystem and delivery architecture:** Logical [SVG](../exports/reference-architectures/ra-01-mcgr-framework-mcgr-framework-ecosystem-and-delivery-architecture.svg) · [PNG](../exports/reference-architectures/ra-01-mcgr-framework-mcgr-framework-ecosystem-and-delivery-architecture.png) · [PDF](../exports/reference-architectures/ra-01-mcgr-framework-mcgr-framework-ecosystem-and-delivery-architecture.pdf) · [Draw.io](../source-files/reference-architectures/ra-01-mcgr-framework-mcgr-framework-ecosystem-and-delivery-architecture.drawio)
+
+See the [complete inventory](../evidence/reference-architecture-inventory.md).
+
+<!-- reference-architecture-inventory:end -->

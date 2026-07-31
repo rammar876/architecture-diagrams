@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">RA-06: Cloud FinOps Governance</title>
+<desc id="desc">Connect cost visibility and ownership to forecast decisions, optimization, validated savings, and executive accountability.</desc>
+<metadata id="drawio-source" data-encoding="base64">PG14ZmlsZSBob3N0PSJhcHAuZGlhZ3JhbXMubmV0IiBtb2RpZmllZD0iMjAyNi0wNy0yN1QwMDowMDowMC4wMDBaIiBhZ2VudD0iQ29kZXggcmVmZXJlbmNlIGFyY2hpdGVjdHVyZSBnZW5lcmF0b3IiIHZlcnNpb249IjI0LjcuMTciPgo8ZGlhZ3JhbSBpZD0iUkEtMDYiIG5hbWU9IlJBLTA2Ij4KPG14R3JhcGhNb2RlbCBkeD0iMTYwMCIgZHk9IjkwMCIgZ3JpZD0iMSIgZ3JpZFNpemU9IjEwIiBndWlkZXM9IjEiIHRvb2x0aXBzPSIxIiBjb25uZWN0PSIxIiBhcnJvd3M9IjEiIGZvbGQ9IjEiIHBhZ2U9IjEiIHBhZ2VTY2FsZT0iMSIgcGFnZVdpZHRoPSIxNjAwIiBwYWdlSGVpZ2h0PSI5MDAiIGJhY2tncm91bmQ9IiNGRkZGRkYiIG1hdGg9IjAiIHNoYWRvdz0iMCI+Cjxyb290PjxteENlbGwgaWQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1wYWdlIiB2YWx1ZT0iMDAtcGFnZSIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItem9uZXMiIHZhbHVlPSIxMC16b25lcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItbm9kZXMiIHZhbHVlPSIyMC1ub2RlcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItcHJpbWFyeSIgdmFsdWU9IjMwLXByaW1hcnktZmxvd3MiIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWNvbnRyb2wiIHZhbHVlPSI0MC1jb250cm9sLWZlZWRiYWNrIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1ib3VuZGFyeSIgdmFsdWU9IjUwLXRydXN0LWJvdW5kYXJpZXMiIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWFubm90YXRpb25zIiB2YWx1ZT0iNjAtYW5ub3RhdGlvbnMiIHBhcmVudD0iMCIvPgo8bXhDZWxsIGlkPSJwYWdlLWJhY2tncm91bmQiIHZhbHVlPSIiIHN0eWxlPSJzaGFwZT1yZWN0YW5nbGU7ZmlsbENvbG9yPSNGRkZGRkY7c3Ryb2tlQ29sb3I9bm9uZTtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1wYWdlIj48bXhHZW9tZXRyeSB4PSIwIiB5PSIwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUx4oCTRTYtMS0xIiB2YWx1ZT0idXNhZ2UsIGFsbG9jYXRlZCBjb3N0LCBvd25lciwgZm9yZWNhc3QsIGFwcHJvdmVkIGFjdCIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJGMSIgdGFyZ2V0PSJGMiI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUx4oCTRTYtMi0xIiB2YWx1ZT0iIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkYyIiB0YXJnZXQ9IkYzIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTHigJNFNi0zLTEiIHZhbHVlPSIiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRjMiIHRhcmdldD0iRjQiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMeKAk0U2LTQtMSIgdmFsdWU9IiIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJGNCIgdGFyZ2V0PSJGNSI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUx4oCTRTYtNS0xIiB2YWx1ZT0iIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkY1IiB0YXJnZXQ9IkY2Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTHigJNFNi02LTEiIHZhbHVlPSIiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRjYiIHRhcmdldD0iRjciPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNy0xLTEiIHZhbHVlPSJhbGxvY2F0aW9uIHJ1bGVzIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0xO2VuZEFycm93PW9wZW47ZW5kRmlsbD0wOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1jb250cm9sIiBzb3VyY2U9IkY4IiB0YXJnZXQ9IkYyIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTgtMS0xIiB2YWx1ZT0iZGVjaXNpb24gZ3VhcmRyYWlscyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MTtlbmRBcnJvdz1vcGVuO2VuZEZpbGw9MDsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItY29udHJvbCIgc291cmNlPSJGOSIgdGFyZ2V0PSJGNSI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkU5LTEtMSIgdmFsdWU9InZhbGlkYXRlZCBLUEkiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRjciIHRhcmdldD0iRjEwIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTEwLTEtMSIgdmFsdWU9InJldmlzZWQgdGFyZ2V0cyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSM3NDUxQTY7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MTtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLWNvbnRyb2wiIHNvdXJjZT0iRjEwIiB0YXJnZXQ9IkY0Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRjEiIHZhbHVlPSJCaWxsaW5nICsgdXNhZ2UgZGF0YSIgZXZpZGVuY2U9ImRvY3MvY2xvdWQtY29zdC1nb3Zlcm5hbmNlLm1kIiByb2xlPSJJbnRha2UiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InNoYXBlPXBhcmFsbGVsb2dyYW07cGVyaW1ldGVyPXBhcmFsbGVsb2dyYW1QZXJpbWV0ZXI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjcwIiB5PSIzNTUiIHdpZHRoPSIxODAiIGhlaWdodD0iODAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkYyIiB2YWx1ZT0iTm9ybWFsaXplICsgYWxsb2NhdGUiIGV2aWRlbmNlPSJtb2RlbHMvdGFnZ2luZy1nb3Zlcm5hbmNlLW1vZGVsLm1kIiByb2xlPSJQcm9jZXNzIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyb3VuZGVkPTE7YXJjU2l6ZT0xMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iMjg1IiB5PSIzNTUiIHdpZHRoPSIxODAiIGhlaWdodD0iODAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkYzIiB2YWx1ZT0iQXNzaWduIGNvc3Qgb3duZXIiIGV2aWRlbmNlPSJkb2NzL2Zpbm9wcy1vcGVyYXRpbmctbW9kZWwubWQiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI1MDAiIHk9IjM1NSIgd2lkdGg9IjE4MCIgaGVpZ2h0PSI4MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRjQiIHZhbHVlPSJGb3JlY2FzdCArIHVuaXQgZWNvbm9taWNzIiBldmlkZW5jZT0ibW9kZWxzL3VuaXQtZWNvbm9taWNzLW1vZGVsLm1kIiByb2xlPSJQcm9jZXNzIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyb3VuZGVkPTE7YXJjU2l6ZT0xMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iNzE1IiB5PSIzNTUiIHdpZHRoPSIxOTAiIGhlaWdodD0iODAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkY1IiB2YWx1ZT0iUHJpb3JpdGl6ZSBvcHRpbWl6YXRpb24iIGV2aWRlbmNlPSJtb2RlbHMvY29zdC1vcHRpbWl6YXRpb24tbW9kZWwubWQiIHJvbGU9IkRlY2lzaW9uIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyaG9tYnVzO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGRkY0RDY7c3Ryb2tlQ29sb3I9I0I3NzkxRjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI5NTAiIHk9IjM0NSIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMDAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkY2IiB2YWx1ZT0iRXhlY3V0ZSByaWdodHNpemluZyAvIGNvbW1pdG1lbnQiIGV2aWRlbmNlPSJkb2NzL3JpZ2h0c2l6aW5nLXN0cmF0ZWd5Lm1kLCByZXNlcnZlZC1pbnN0YW5jZS1tb2RlbC5tZCIgcm9sZT0iUHJvY2VzcyIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjExNjAiIHk9IjM1NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI4MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRjciIHZhbHVlPSJWYWxpZGF0ZSBzYXZpbmdzICsgcmVwb3J0IiBldmlkZW5jZT0iZG9jcy9leGVjdXRpdmUtY29zdC1yZXBvcnRpbmcubWQiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMzkwIiB5PSIzNTUiIHdpZHRoPSIxNDAiIGhlaWdodD0iODAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkY4IiB2YWx1ZT0iVGFnZ2luZyArIGFsbG9jYXRpb24gcG9saWN5IiBldmlkZW5jZT0ibW9kZWxzL3RhZ2dpbmctZ292ZXJuYW5jZS1tb2RlbC5tZCIgcm9sZT0iQ29udHJvbCIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0ic2hhcGU9aGV4YWdvbjtwZXJpbWV0ZXI9aGV4YWdvblBlcmltZXRlcjI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0ZERUNFQztzdHJva2VDb2xvcj0jQjk0QTQ4O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjMzMCIgeT0iMTgwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9Ijc2IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJGOSIgdmFsdWU9IkJ1ZGdldCAvIHJpc2sgZ3VhcmRyYWlscyIgZXZpZGVuY2U9ImRvY3MvZmlub3BzLXJldmlldy1jeWNsZS5tZCIgcm9sZT0iQ29udHJvbCIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0ic2hhcGU9aGV4YWdvbjtwZXJpbWV0ZXI9aGV4YWdvblBlcmltZXRlcjI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0ZERUNFQztzdHJva2VDb2xvcj0jQjk0QTQ4O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjczMCIgeT0iMTgwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9Ijc2IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJGMTAiIHZhbHVlPSJFeGVjdXRpdmUgY29zdCBkYXNoYm9hcmQiIGV2aWRlbmNlPSJkYXNoYm9hcmRzL2Zpbm9wcy1rcGktZGFzaGJvYXJkLm1kIiByb2xlPSJBcnRpZmFjdCIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0ic2hhcGU9ZG9jdW1lbnQ7Ym91bmRlZExibD0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGM0VCRkE7c3Ryb2tlQ29sb3I9Izc0NTFBNjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMDgwIiB5PSI2MDAiIHdpZHRoPSIyNDAiIGhlaWdodD0iODIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtdGl0bGUiIHZhbHVlPSJSQS0wNiDigJQgQ2xvdWQgRmluT3BzIEdvdmVybmFuY2UiIHN0eWxlPSJ0ZXh0O2h0bWw9MTthbGlnbj1sZWZ0O3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MjQ7Zm9udFN0eWxlPTE7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjYwIiB5PSIzNCIgd2lkdGg9IjExMDAiIGhlaWdodD0iNDIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtc3VidGl0bGUiIHZhbHVlPSJjbG91ZC1maW5vcHMtZ292ZXJuYW5jZSDCtyBDb25uZWN0IGNvc3QgdmlzaWJpbGl0eSBhbmQgb3duZXJzaGlwIHRvIGZvcmVjYXN0IGRlY2lzaW9ucywgb3B0aW1pemF0aW9uLCB2YWxpZGF0ZWQgc2F2aW5ncywgYW5kIGV4ZWN1dGl2ZSBhY2NvdW50YWJpbGl0eS4iIHN0eWxlPSJ0ZXh0O2h0bWw9MTthbGlnbj1sZWZ0O3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTM7Zm9udENvbG9yPSM0NzU1Njk7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjYwIiB5PSI3OCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMjgiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtYmFkZ2UiIHZhbHVlPSJSRUZFUkVOQ0UgTU9ERUwiIHN0eWxlPSJyb3VuZGVkPTE7YXJjU2l6ZT01MDt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTExO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjEzMzAiIHk9IjQwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjMyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48L3Jvb3Q+CjwvbXhHcmFwaE1vZGVsPgo8L2RpYWdyYW0+CjwvbXhmaWxlPg==</metadata>
+<defs>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3973AC"/></marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#B94A48" stroke-width="1.5"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7451A6"/></marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8A5A00"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+    .figure-title { font-size: 24px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #475569; }
+    .badge { font-size: 11px; font-weight: 700; letter-spacing: .6px; }
+    .zone { font-size: 14px; font-weight: 700; fill: #334155; }
+    .node-label { font-size: 12px; font-weight: 700; }
+    .edge-label { font-size: 10px; fill: #334155; paint-order: stroke; stroke: #FFFFFF; stroke-width: 5px; stroke-linejoin: round; }
+    .footer { font-size: 10px; fill: #475569; }
+  </style>
+</defs>
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<text x="60" y="65" class="figure-title">RA-06 — Cloud FinOps Governance</text>
+<text x="60" y="96" class="subtitle">cloud-finops-governance · Connect cost visibility and ownership to forecast decisions, optimization, validated savings, and executive accountability.</text>
+<rect x="1330" y="40" width="200" height="32" rx="16" fill="#E8F1FB" stroke="#3973AC"/>
+<text x="1430" y="61" class="badge" text-anchor="middle">REFERENCE MODEL</text>
+
+<g>
+  <polyline points="250,395 285,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="250" y="388" class="edge-label" text-anchor="middle">usage, allocated cost, owner, forecast, ap</text>
+</g>
+<g>
+  <polyline points="465,395 500,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="680,395 715,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="905,395 950,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="1115,395 1160,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="1350,395 1390,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="440,256 440,305.5 375,305.5 375,355" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="440" y="298.5" class="edge-label" text-anchor="middle">allocation rules</text>
+</g>
+<g>
+  <polyline points="835,256 835,300.5 1032.5,300.5 1032.5,345" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="835" y="293.5" class="edge-label" text-anchor="middle">decision guardrails</text>
+</g>
+<g>
+  <polyline points="1460,435 1460,517.5 1200,517.5 1200,600" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1460" y="510.5" class="edge-label" text-anchor="middle">validated KPI</text>
+</g>
+<g>
+  <polyline points="1200,682 1200,737 810,737 810,435" fill="none" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="1200" y="730" class="edge-label" text-anchor="middle">revised targets</text>
+</g>
+<g id="F1" data-role="Intake" data-status="conceptual" data-evidence="docs/cloud-cost-governance.md">
+  <title>F1: Billing + usage data. Evidence: docs/cloud-cost-governance.md</title>
+  <polygon points="88,355 250,355 232,435 70,435" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="160" y="391.5" class="node-label" text-anchor="middle"><tspan x="160" dy="0">Billing + usage</tspan><tspan x="160" dy="17">data</tspan></text>
+</g>
+<g id="F2" data-role="Process" data-status="conceptual" data-evidence="models/tagging-governance-model.md">
+  <title>F2: Normalize + allocate. Evidence: models/tagging-governance-model.md</title>
+  <rect x="285" y="355" width="180" height="80" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="375" y="391.5" class="node-label" text-anchor="middle"><tspan x="375" dy="0">Normalize +</tspan><tspan x="375" dy="17">allocate</tspan></text>
+</g>
+<g id="F3" data-role="Process" data-status="conceptual" data-evidence="docs/finops-operating-model.md">
+  <title>F3: Assign cost owner. Evidence: docs/finops-operating-model.md</title>
+  <rect x="500" y="355" width="180" height="80" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="590" y="400" class="node-label" text-anchor="middle"><tspan x="590" dy="0">Assign cost owner</tspan></text>
+</g>
+<g id="F4" data-role="Process" data-status="conceptual" data-evidence="models/unit-economics-model.md">
+  <title>F4: Forecast + unit economics. Evidence: models/unit-economics-model.md</title>
+  <rect x="715" y="355" width="190" height="80" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="810" y="391.5" class="node-label" text-anchor="middle"><tspan x="810" dy="0">Forecast + unit</tspan><tspan x="810" dy="17">economics</tspan></text>
+</g>
+<g id="F5" data-role="Decision" data-status="conceptual" data-evidence="models/cost-optimization-model.md">
+  <title>F5: Prioritize optimization. Evidence: models/cost-optimization-model.md</title>
+  <polygon points="1032.5,345 1115,395 1032.5,445 950,395" fill="#FFF4D6" stroke="#B7791F" stroke-width="2"/>
+  <text x="1032.5" y="391.5" class="node-label" text-anchor="middle"><tspan x="1032.5" dy="0">Prioritize</tspan><tspan x="1032.5" dy="17">optimization</tspan></text>
+</g>
+<g id="F6" data-role="Process" data-status="conceptual" data-evidence="docs/rightsizing-strategy.md, reserved-instance-model.md">
+  <title>F6: Execute rightsizing / commitment. Evidence: docs/rightsizing-strategy.md, reserved-instance-model.md</title>
+  <rect x="1160" y="355" width="190" height="80" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="1255" y="391.5" class="node-label" text-anchor="middle"><tspan x="1255" dy="0">Execute rightsizing</tspan><tspan x="1255" dy="17">/ commitment</tspan></text>
+</g>
+<g id="F7" data-role="Process" data-status="conceptual" data-evidence="docs/executive-cost-reporting.md">
+  <title>F7: Validate savings + report. Evidence: docs/executive-cost-reporting.md</title>
+  <rect x="1390" y="355" width="140" height="80" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="1460" y="383" class="node-label" text-anchor="middle"><tspan x="1460" dy="0">Validate</tspan><tspan x="1460" dy="17">savings +</tspan><tspan x="1460" dy="17">report</tspan></text>
+</g>
+<g id="F8" data-role="Control" data-status="conceptual" data-evidence="models/tagging-governance-model.md">
+  <title>F8: Tagging + allocation policy. Evidence: models/tagging-governance-model.md</title>
+  <polygon points="348,180 532,180 550,218 532,256 348,256 330,218" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="440" y="214.5" class="node-label" text-anchor="middle"><tspan x="440" dy="0">Tagging + allocation</tspan><tspan x="440" dy="17">policy</tspan></text>
+</g>
+<g id="F9" data-role="Control" data-status="conceptual" data-evidence="docs/finops-review-cycle.md">
+  <title>F9: Budget / risk guardrails. Evidence: docs/finops-review-cycle.md</title>
+  <polygon points="748,180 922,180 940,218 922,256 748,256 730,218" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="835" y="214.5" class="node-label" text-anchor="middle"><tspan x="835" dy="0">Budget / risk</tspan><tspan x="835" dy="17">guardrails</tspan></text>
+</g>
+<g id="F10" data-role="Artifact" data-status="conceptual" data-evidence="dashboards/finops-kpi-dashboard.md">
+  <title>F10: Executive cost dashboard. Evidence: dashboards/finops-kpi-dashboard.md</title>
+  <path d="M 1080 600 H 1320 V 668 C 1285 652, 1115 684, 1080 668 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="1200" y="646" class="node-label" text-anchor="middle"><tspan x="1200" dy="0">Executive cost dashboard</tspan></text>
+</g>
+<g transform="translate(60 808)">
+  <rect x="0" y="0" width="760" height="56" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="18" y="17" width="54" height="24" rx="6" fill="#E8F1FB" stroke="#3973AC"/>
+  <text x="82" y="33" class="footer">Process</text>
+  <ellipse cx="170" cy="22" rx="27" ry="6" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <rect x="143" y="22" width="54" height="18" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <text x="207" y="33" class="footer">Evidence</text>
+  <polygon points="300,16 322,29 300,42 278,29" fill="#FFF4D6" stroke="#B7791F"/>
+  <text x="332" y="33" class="footer">Decision</text>
+  <line x1="412" y1="29" x2="478" y2="29" stroke="#3973AC" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="490" y="33" class="footer">Primary flow</text>
+  <line x1="585" y1="29" x2="651" y2="29" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="662" y="33" class="footer">Feedback</text>
+</g>
+<g transform="translate(850 808)">
+  <text x="0" y="15" class="footer">Evidence basis: docs/cloud-cost-governance.md, models/tagging-governance-model.md, docs/finops-operating-model.md, models/unit-economics-model.md</text>
+  <text x="0" y="34" class="footer">Solid = current/evidenced; dashed node = target/recommended.</text>
+  <text x="0" y="51" class="footer">RA-06 · revision 2026-07-27</text>
+</g>
+</svg>

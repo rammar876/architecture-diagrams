@@ -24,3 +24,13 @@ Use it to explain cost ownership and decision-making across cloud teams.
 ## Use Guidance
 
 Use this family when the visual needs to explain cost ownership, optimization, or savings validation.
+
+<!-- reference-architecture-inventory:start -->
+
+## Repository reference architectures
+
+- **RA-06 — Cloud FinOps Governance:** Logical [SVG](../exports/reference-architectures/ra-06-cloud-finops-governance-cloud-finops-governance.svg) · [PNG](../exports/reference-architectures/ra-06-cloud-finops-governance-cloud-finops-governance.png) · [PDF](../exports/reference-architectures/ra-06-cloud-finops-governance-cloud-finops-governance.pdf) · [Draw.io](../source-files/reference-architectures/ra-06-cloud-finops-governance-cloud-finops-governance.drawio)
+
+See the [complete inventory](../evidence/reference-architecture-inventory.md).
+
+<!-- reference-architecture-inventory:end -->

@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">RA-28: Multi-Cloud Governance and SRE Framework</title>
+<desc id="desc">Show the three-layer governance, SRE, and observability model over AWS, Azure, and GCP, with FinTech evidence and research publication outputs.</desc>
+<metadata id="drawio-source" data-encoding="base64">PG14ZmlsZSBob3N0PSJhcHAuZGlhZ3JhbXMubmV0IiBtb2RpZmllZD0iMjAyNi0wNy0yN1QwMDowMDowMC4wMDBaIiBhZ2VudD0iQ29kZXggcmVmZXJlbmNlIGFyY2hpdGVjdHVyZSBnZW5lcmF0b3IiIHZlcnNpb249IjI0LjcuMTciPgo8ZGlhZ3JhbSBpZD0iUkEtMjgiIG5hbWU9IlJBLTI4Ij4KPG14R3JhcGhNb2RlbCBkeD0iMTYwMCIgZHk9IjkwMCIgZ3JpZD0iMSIgZ3JpZFNpemU9IjEwIiBndWlkZXM9IjEiIHRvb2x0aXBzPSIxIiBjb25uZWN0PSIxIiBhcnJvd3M9IjEiIGZvbGQ9IjEiIHBhZ2U9IjEiIHBhZ2VTY2FsZT0iMSIgcGFnZVdpZHRoPSIxNjAwIiBwYWdlSGVpZ2h0PSI5MDAiIGJhY2tncm91bmQ9IiNGRkZGRkYiIG1hdGg9IjAiIHNoYWRvdz0iMCI+Cjxyb290PjxteENlbGwgaWQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1wYWdlIiB2YWx1ZT0iMDAtcGFnZSIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItem9uZXMiIHZhbHVlPSIxMC16b25lcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItbm9kZXMiIHZhbHVlPSIyMC1ub2RlcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItcHJpbWFyeSIgdmFsdWU9IjMwLXByaW1hcnktZmxvd3MiIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWNvbnRyb2wiIHZhbHVlPSI0MC1jb250cm9sLWZlZWRiYWNrIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1ib3VuZGFyeSIgdmFsdWU9IjUwLXRydXN0LWJvdW5kYXJpZXMiIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWFubm90YXRpb25zIiB2YWx1ZT0iNjAtYW5ub3RhdGlvbnMiIHBhcmVudD0iMCIvPgo8bXhDZWxsIGlkPSJwYWdlLWJhY2tncm91bmQiIHZhbHVlPSIiIHN0eWxlPSJzaGFwZT1yZWN0YW5nbGU7ZmlsbENvbG9yPSNGRkZGRkY7c3Ryb2tlQ29sb3I9bm9uZTtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1wYWdlIj48bXhHZW9tZXRyeSB4PSIwIiB5PSIwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IloxIiB2YWx1ZT0iR292ZXJuYW5jZSBsYXllciIgc3R5bGU9InN3aW1sYW5lO2hvcml6b250YWw9MTtzdGFydFNpemU9MzQ7cm91bmRlZD0xO2ZpbGxDb2xvcj1ub25lO3N0cm9rZUNvbG9yPSNBQUIyQkQ7ZGFzaGVkPTA7bG9ja2VkPTE7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItem9uZXMiPjxteEdlb21ldHJ5IHg9IjE1MCIgeT0iMTY1IiB3aWR0aD0iMTMwMCIgaGVpZ2h0PSIxMzAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IloyIiB2YWx1ZT0iU1JFIHJlbGlhYmlsaXR5IGxheWVyIiBzdHlsZT0ic3dpbWxhbmU7aG9yaXpvbnRhbD0xO3N0YXJ0U2l6ZT0zNDtyb3VuZGVkPTE7ZmlsbENvbG9yPW5vbmU7c3Ryb2tlQ29sb3I9I0FBQjJCRDtkYXNoZWQ9MDtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci16b25lcyI+PG14R2VvbWV0cnkgeD0iMTUwIiB5PSIzMjUiIHdpZHRoPSIxMzAwIiBoZWlnaHQ9IjEzMCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iWjMiIHZhbHVlPSJPYnNlcnZhYmlsaXR5IGxheWVyIiBzdHlsZT0ic3dpbWxhbmU7aG9yaXpvbnRhbD0xO3N0YXJ0U2l6ZT0zNDtyb3VuZGVkPTE7ZmlsbENvbG9yPW5vbmU7c3Ryb2tlQ29sb3I9I0FBQjJCRDtkYXNoZWQ9MDtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci16b25lcyI+PG14R2VvbWV0cnkgeD0iMTUwIiB5PSI0ODUiIHdpZHRoPSIxMzAwIiBoZWlnaHQ9IjEzMCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iWjQiIHZhbHVlPSJDbG91ZCBwbGF0Zm9ybXMgYW5kIHJlc2VhcmNoIG91dGNvbWVzIiBzdHlsZT0ic3dpbWxhbmU7aG9yaXpvbnRhbD0xO3N0YXJ0U2l6ZT0zNDtyb3VuZGVkPTE7ZmlsbENvbG9yPW5vbmU7c3Ryb2tlQ29sb3I9I0FBQjJCRDtkYXNoZWQ9MDtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci16b25lcyI+PG14R2VvbWV0cnkgeD0iMTUwIiB5PSI2NDUiIHdpZHRoPSIxMzAwIiBoZWlnaHQ9IjEzMCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTHigJNFMy0xLTEiIHZhbHVlPSJwb2xpY3ksIGNvbXBsaWFuY2UgcG9zdHVyZSwgY29zdCBjb25zdHJhaW50cyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MTtlbmRBcnJvdz1vcGVuO2VuZEZpbGw9MDsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItY29udHJvbCIgc291cmNlPSJHMSIgdGFyZ2V0PSJHMiI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUx4oCTRTMtMi0xIiB2YWx1ZT0iIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0xO2VuZEFycm93PW9wZW47ZW5kRmlsbD0wOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1jb250cm9sIiBzb3VyY2U9IkcyIiB0YXJnZXQ9IkczIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTHigJNFMy0zLTEiIHZhbHVlPSIiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jQjk0QTQ4O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTE7ZW5kQXJyb3c9b3BlbjtlbmRGaWxsPTA7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLWNvbnRyb2wiIHNvdXJjZT0iRzMiIHRhcmdldD0iRzQiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNOKAk0U2LTEtMSIgdmFsdWU9Im9iamVjdGl2ZXMsIGJ1ZGdldCBzdGF0ZSwgcmVzcG9uc2Ugb3V0Y29tZSIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJHNSIgdGFyZ2V0PSJHNiI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkU04oCTRTYtMi0xIiB2YWx1ZT0iIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ikc2IiB0YXJnZXQ9Ikc3Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTTigJNFNi0zLTEiIHZhbHVlPSIiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRzciIHRhcmdldD0iRzgiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFN+KAk0U5LTEtMSIgdmFsdWU9ImNvcnJlbGF0ZWQgdGVsZW1ldHJ5IiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9Ikc5IiB0YXJnZXQ9IkcxMCI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkU34oCTRTktMi0xIiB2YWx1ZT0iIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkcxMCIgdGFyZ2V0PSJHMTEiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFN+KAk0U5LTMtMSIgdmFsdWU9IiIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJHMTEiIHRhcmdldD0iRzEyIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTEw4oCTRTEyLTEtMSIgdmFsdWU9InByb3ZpZGVyIHNpZ25hbHMiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRzEzIiB0YXJnZXQ9IkcxMiI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxMy0xLTEiIHZhbHVlPSJpbmNpZGVudCBzaWduYWwiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRzEyIiB0YXJnZXQ9Ikc3Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTE0LTEtMSIgdmFsdWU9InJlbGlhYmlsaXR5IHBvc3R1cmUiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRzgiIHRhcmdldD0iRzQiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMTUtMS0xIiB2YWx1ZT0iZ292ZXJuZWQgU0xPcyIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJHNCIgdGFyZ2V0PSJHNSI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxNi0xLTEiIHZhbHVlPSJ2YWxpZGF0ZWQgb3V0Y29tZXMiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRzgiIHRhcmdldD0iRzE2Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTE3LTEtMSIgdmFsdWU9InJlc2VhcmNoIGV2aWRlbmNlIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkcxNiIgdGFyZ2V0PSJHMTciPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMTgtMS0xIiB2YWx1ZT0iaW1wcm92ZW1lbnQgZmVlZGJhY2siIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iRzE2IiB0YXJnZXQ9IkcxIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzEiIHZhbHVlPSJQb2xpY3kgZW5mb3JjZW1lbnQiIGV2aWRlbmNlPSJjYXNlLXN0dWR5L2ZpbnRlY2gtdXNlLWNhc2UubWQiIHJvbGU9IkNvbnRyb2wiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InNoYXBlPWhleGFnb247cGVyaW1ldGVyPWhleGFnb25QZXJpbWV0ZXIyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGREVDRUM7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIyMTAiIHk9IjIwMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzIiIHZhbHVlPSJDb21wbGlhbmNlIGNvbnRyb2xzIiBldmlkZW5jZT0iY2FzZS1zdHVkeS9maW50ZWNoLXVzZS1jYXNlLm1kIiByb2xlPSJDb250cm9sIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJzaGFwZT1oZXhhZ29uO3BlcmltZXRlcj1oZXhhZ29uUGVyaW1ldGVyMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRkRFQ0VDO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iNTEwIiB5PSIyMDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iNzAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkczIiB2YWx1ZT0iQ29zdCBnb3Zlcm5hbmNlIiBldmlkZW5jZT0iY2FzZS1zdHVkeS9maW50ZWNoLXVzZS1jYXNlLm1kIiByb2xlPSJDb250cm9sIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJzaGFwZT1oZXhhZ29uO3BlcmltZXRlcj1oZXhhZ29uUGVyaW1ldGVyMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRkRFQ0VDO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iODEwIiB5PSIyMDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iNzAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ikc0IiB2YWx1ZT0iU3RhbmRhcmRpemVkIGdvdmVybmFuY2UgZGVjaXNpb24iIGV2aWRlbmNlPSJvdmVydmlldyBhbmQgcHJvcG9zZWQgc29sdXRpb24iIHJvbGU9IkRlY2lzaW9uIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyaG9tYnVzO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGRkY0RDY7c3Ryb2tlQ29sb3I9I0I3NzkxRjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMTEwIiB5PSIxOTAiIHdpZHRoPSIyMTAiIGhlaWdodD0iOTAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ikc1IiB2YWx1ZT0iU0xPcyArIFNMSXMiIGV2aWRlbmNlPSJTUkUgbGF5ZXIgZGVzY3JpcHRpb24iIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIyMTAiIHk9IjM2MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzYiIHZhbHVlPSJFcnJvciBidWRnZXRzIiBldmlkZW5jZT0iU1JFIGxheWVyIGRlc2NyaXB0aW9uIiByb2xlPSJQcm9jZXNzIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyb3VuZGVkPTE7YXJjU2l6ZT0xMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iNTEwIiB5PSIzNjAiIHdpZHRoPSIyMDAiIGhlaWdodD0iNzAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9Ikc3IiB2YWx1ZT0iSW5jaWRlbnQgcmVzcG9uc2UiIGV2aWRlbmNlPSJTUkUgbGF5ZXIgZGVzY3JpcHRpb24iIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI4MTAiIHk9IjM2MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzgiIHZhbHVlPSJSZWxpYWJpbGl0eSByZXZpZXciIGV2aWRlbmNlPSJ1bmlmaWVkIG9wZXJhdGluZyBtb2RlbCIgcm9sZT0iSHVtYW4gYXBwcm92YWwiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3N0cm9rZVdpZHRoPTM7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0ZGRjRENjtzdHJva2VDb2xvcj0jOEE1QTAwO3N0cm9rZVdpZHRoPTM7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjExMTAiIHk9IjM2MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzkiIHZhbHVlPSJMb2dzIiBldmlkZW5jZT0ib2JzZXJ2YWJpbGl0eSBsYXllciBkZXNjcmlwdGlvbiIgcm9sZT0iRGF0YSBzdG9yZSIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0ic2hhcGU9Y3lsaW5kZXIzO2JvdW5kZWRMYmw9MTtiYWNrZ3JvdW5kT3V0bGluZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOUY3RUY7c3Ryb2tlQ29sb3I9IzJFN0Q1QjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIyMTAiIHk9IjUyMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzEwIiB2YWx1ZT0iTWV0cmljcyIgZXZpZGVuY2U9Im9ic2VydmFiaWxpdHkgbGF5ZXIgZGVzY3JpcHRpb24iIHJvbGU9IkRhdGEgc3RvcmUiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InNoYXBlPWN5bGluZGVyMztib3VuZGVkTGJsPTE7YmFja2dyb3VuZE91dGxpbmU9MTt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRTlGN0VGO3N0cm9rZUNvbG9yPSMyRTdENUI7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iNTEwIiB5PSI1MjAiIHdpZHRoPSIyMDAiIGhlaWdodD0iNzAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkcxMSIgdmFsdWU9IlRyYWNlcyIgZXZpZGVuY2U9Im9ic2VydmFiaWxpdHkgbGF5ZXIgZGVzY3JpcHRpb24iIHJvbGU9IkRhdGEgc3RvcmUiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InNoYXBlPWN5bGluZGVyMztib3VuZGVkTGJsPTE7YmFja2dyb3VuZE91dGxpbmU9MTt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRTlGN0VGO3N0cm9rZUNvbG9yPSMyRTdENUI7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iODEwIiB5PSI1MjAiIHdpZHRoPSIyMDAiIGhlaWdodD0iNzAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkcxMiIgdmFsdWU9IkNyb3NzLWNsb3VkIGNvcnJlbGF0aW9uIiBldmlkZW5jZT0iY3Jvc3MtY2xvdWQgb2JzZXJ2YWJpbGl0eSIgcm9sZT0iUHJvY2VzcyIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0icm91bmRlZD0xO2FyY1NpemU9MTI7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U4RjFGQjtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjExMTAiIHk9IjUyMCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzEzIiB2YWx1ZT0iQVdTIiBldmlkZW5jZT0iY2FzZS1zdHVkeSBwcm9ibGVtIHN0YXRlbWVudCIgcm9sZT0iRXh0ZXJuYWwgc3lzdGVtIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyb3VuZGVkPTA7ZG91YmxlPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0Y1RjdGQTtzdHJva2VDb2xvcj0jNUY2QjdBO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjIxMCIgeT0iNjgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjcwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJHMTQiIHZhbHVlPSJBenVyZSIgZXZpZGVuY2U9ImNhc2Utc3R1ZHkgcHJvYmxlbSBzdGF0ZW1lbnQiIHJvbGU9IkV4dGVybmFsIHN5c3RlbSIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0icm91bmRlZD0wO2RvdWJsZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGNUY3RkE7c3Ryb2tlQ29sb3I9IzVGNkI3QTtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI0NjAiIHk9IjY4MCIgd2lkdGg9IjE4MCIgaGVpZ2h0PSI3MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRzE1IiB2YWx1ZT0iR0NQIiBldmlkZW5jZT0iY2FzZS1zdHVkeSBwcm9ibGVtIHN0YXRlbWVudCIgcm9sZT0iRXh0ZXJuYWwgc3lzdGVtIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyb3VuZGVkPTA7ZG91YmxlPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0Y1RjdGQTtzdHJva2VDb2xvcj0jNUY2QjdBO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjcxMCIgeT0iNjgwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjcwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJHMTYiIHZhbHVlPSJGaW5UZWNoIGNhc2Utc3R1ZHkgZXZpZGVuY2UiIGV2aWRlbmNlPSJjYXNlLXN0dWR5L2ZpbnRlY2gtdXNlLWNhc2UubWQiIHJvbGU9IkFydGlmYWN0IiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJzaGFwZT1kb2N1bWVudDtib3VuZGVkTGJsPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0YzRUJGQTtzdHJva2VDb2xvcj0jNzQ1MUE2O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9Ijk2MCIgeT0iNjgwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjcwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJHMTciIHZhbHVlPSJTU1JOICsgY29uZmVyZW5jZSBwdWJsaWNhdGlvbiIgZXZpZGVuY2U9IlJFQURNRS5tZCIgcm9sZT0iQXJ0aWZhY3QiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InNoYXBlPWRvY3VtZW50O2JvdW5kZWRMYmw9MTt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRjNFQkZBO3N0cm9rZUNvbG9yPSM3NDUxQTY7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iMTI1MCIgeT0iNjgwIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjcwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD4KPG14Q2VsbCBpZD0iZmlndXJlLXRpdGxlIiB2YWx1ZT0iUkEtMjgg4oCUIE11bHRpLUNsb3VkIEdvdmVybmFuY2UgYW5kIFNSRSBGcmFtZXdvcmsiIHN0eWxlPSJ0ZXh0O2h0bWw9MTthbGlnbj1sZWZ0O3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MjQ7Zm9udFN0eWxlPTE7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjYwIiB5PSIzNCIgd2lkdGg9IjExMDAiIGhlaWdodD0iNDIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtc3VidGl0bGUiIHZhbHVlPSJNdWx0aS1DbG91ZC1Hb3Zlcm5hbmNlLVNSRS1GcmFtZXdvcmsgwrcgU2hvdyB0aGUgdGhyZWUtbGF5ZXIgZ292ZXJuYW5jZSwgU1JFLCBhbmQgb2JzZXJ2YWJpbGl0eSBtb2RlbCBvdmVyIEFXUywgQXp1cmUsIGFuZCBHQ1AsIHdpdGggRmluVGVjaCBldmlkZW5jZSBhbmQgcmVzZWFyY2ggcHVibGljYXRpb24gb3V0cHV0cy4iIHN0eWxlPSJ0ZXh0O2h0bWw9MTthbGlnbj1sZWZ0O3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTM7Zm9udENvbG9yPSM0NzU1Njk7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjYwIiB5PSI3OCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMjgiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtYmFkZ2UiIHZhbHVlPSJSRUZFUkVOQ0UgTU9ERUwiIHN0eWxlPSJyb3VuZGVkPTE7YXJjU2l6ZT01MDt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTExO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItYW5ub3RhdGlvbnMiPjxteEdlb21ldHJ5IHg9IjEzMzAiIHk9IjQwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjMyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48L3Jvb3Q+CjwvbXhHcmFwaE1vZGVsPgo8L2RpYWdyYW0+CjwvbXhmaWxlPg==</metadata>
+<defs>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3973AC"/></marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#B94A48" stroke-width="1.5"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7451A6"/></marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8A5A00"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+    .figure-title { font-size: 24px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #475569; }
+    .badge { font-size: 11px; font-weight: 700; letter-spacing: .6px; }
+    .zone { font-size: 14px; font-weight: 700; fill: #334155; }
+    .node-label { font-size: 12px; font-weight: 700; }
+    .edge-label { font-size: 10px; fill: #334155; paint-order: stroke; stroke: #FFFFFF; stroke-width: 5px; stroke-linejoin: round; }
+    .footer { font-size: 10px; fill: #475569; }
+  </style>
+</defs>
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<text x="60" y="65" class="figure-title">RA-28 — Multi-Cloud Governance and SRE Framework</text>
+<text x="60" y="96" class="subtitle">Multi-Cloud-Governance-SRE-Framework · Show the three-layer governance, SRE, and observability model over AWS, Azure, and GCP, with FinTech evidence and research publication outputs.</text>
+<rect x="1330" y="40" width="200" height="32" rx="16" fill="#E8F1FB" stroke="#3973AC"/>
+<text x="1430" y="61" class="badge" text-anchor="middle">REFERENCE MODEL</text>
+<g>
+  <rect x="150" y="165" width="1300" height="130" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="168" y="190" class="zone">Governance layer</text>
+</g>
+<g>
+  <rect x="150" y="325" width="1300" height="130" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="168" y="350" class="zone">SRE reliability layer</text>
+</g>
+<g>
+  <rect x="150" y="485" width="1300" height="130" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="168" y="510" class="zone">Observability layer</text>
+</g>
+<g>
+  <rect x="150" y="645" width="1300" height="130" rx="14"
+    fill="#F5F7FA" fill-opacity="0.42"
+    stroke="#AAB2BD" stroke-width="1.5"
+    />
+  <text x="168" y="670" class="zone">Cloud platforms and research outcomes</text>
+</g>
+<g>
+  <polyline points="410,235 510,235" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="410" y="228" class="edge-label" text-anchor="middle">policy, compliance posture, cost constrain</text>
+</g>
+<g>
+  <polyline points="710,235 810,235" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  
+</g>
+<g>
+  <polyline points="1010,235 1110,235" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  
+</g>
+<g>
+  <polyline points="410,395 510,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="410" y="388" class="edge-label" text-anchor="middle">objectives, budget state, response outcome</text>
+</g>
+<g>
+  <polyline points="710,395 810,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="1010,395 1110,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="410,555 510,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="410" y="548" class="edge-label" text-anchor="middle">correlated telemetry</text>
+</g>
+<g>
+  <polyline points="710,555 810,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="1010,555 1110,555" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="300,680 300,635 1215,635 1215,590" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="300" y="628" class="edge-label" text-anchor="middle">provider signals</text>
+</g>
+<g>
+  <polyline points="1215,520 1215,475 910,475 910,430" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1215" y="468" class="edge-label" text-anchor="middle">incident signal</text>
+</g>
+<g>
+  <polyline points="1215,360 1215,320 1215,320 1215,280" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1215" y="313" class="edge-label" text-anchor="middle">reliability posture</text>
+</g>
+<g>
+  <polyline points="1215,280 1215,320 310,320 310,360" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1215" y="313" class="edge-label" text-anchor="middle">governed SLOs</text>
+</g>
+<g>
+  <polyline points="1215,430 1215,555 1070,555 1070,680" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1215" y="548" class="edge-label" text-anchor="middle">validated outcomes</text>
+</g>
+<g>
+  <polyline points="1180,715 1250,715" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1180" y="708" class="edge-label" text-anchor="middle">research evidence</text>
+</g>
+<g>
+  <polyline points="1070,680 1070,475 310,475 310,270" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="1070" y="468" class="edge-label" text-anchor="middle">improvement feedback</text>
+</g>
+<g id="G1" data-role="Control" data-status="conceptual" data-evidence="case-study/fintech-use-case.md">
+  <title>G1: Policy enforcement. Evidence: case-study/fintech-use-case.md</title>
+  <polygon points="228,200 392,200 410,235 392,270 228,270 210,235" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="310" y="240" class="node-label" text-anchor="middle"><tspan x="310" dy="0">Policy enforcement</tspan></text>
+</g>
+<g id="G2" data-role="Control" data-status="conceptual" data-evidence="case-study/fintech-use-case.md">
+  <title>G2: Compliance controls. Evidence: case-study/fintech-use-case.md</title>
+  <polygon points="528,200 692,200 710,235 692,270 528,270 510,235" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="610" y="240" class="node-label" text-anchor="middle"><tspan x="610" dy="0">Compliance controls</tspan></text>
+</g>
+<g id="G3" data-role="Control" data-status="conceptual" data-evidence="case-study/fintech-use-case.md">
+  <title>G3: Cost governance. Evidence: case-study/fintech-use-case.md</title>
+  <polygon points="828,200 992,200 1010,235 992,270 828,270 810,235" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="910" y="240" class="node-label" text-anchor="middle"><tspan x="910" dy="0">Cost governance</tspan></text>
+</g>
+<g id="G4" data-role="Decision" data-status="conceptual" data-evidence="overview and proposed solution">
+  <title>G4: Standardized governance decision. Evidence: overview and proposed solution</title>
+  <polygon points="1215,190 1320,235 1215,280 1110,235" fill="#FFF4D6" stroke="#B7791F" stroke-width="2"/>
+  <text x="1215" y="231.5" class="node-label" text-anchor="middle"><tspan x="1215" dy="0">Standardized</tspan><tspan x="1215" dy="17">governance decision</tspan></text>
+</g>
+<g id="G5" data-role="Process" data-status="conceptual" data-evidence="SRE layer description">
+  <title>G5: SLOs + SLIs. Evidence: SRE layer description</title>
+  <rect x="210" y="360" width="200" height="70" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="310" y="400" class="node-label" text-anchor="middle"><tspan x="310" dy="0">SLOs + SLIs</tspan></text>
+</g>
+<g id="G6" data-role="Process" data-status="conceptual" data-evidence="SRE layer description">
+  <title>G6: Error budgets. Evidence: SRE layer description</title>
+  <rect x="510" y="360" width="200" height="70" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="610" y="400" class="node-label" text-anchor="middle"><tspan x="610" dy="0">Error budgets</tspan></text>
+</g>
+<g id="G7" data-role="Process" data-status="conceptual" data-evidence="SRE layer description">
+  <title>G7: Incident response. Evidence: SRE layer description</title>
+  <rect x="810" y="360" width="200" height="70" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="910" y="400" class="node-label" text-anchor="middle"><tspan x="910" dy="0">Incident response</tspan></text>
+</g>
+<g id="G8" data-role="Human approval" data-status="conceptual" data-evidence="unified operating model">
+  <title>G8: Reliability review. Evidence: unified operating model</title>
+  <rect x="1110" y="360" width="210" height="70" rx="12" fill="#FFF4D6" stroke="#8A5A00" stroke-width="3"/>
+  <text x="1215" y="400" class="node-label" text-anchor="middle"><tspan x="1215" dy="0">Reliability review</tspan></text>
+</g>
+<g id="G9" data-role="Data store" data-status="conceptual" data-evidence="observability layer description">
+  <title>G9: Logs. Evidence: observability layer description</title>
+  <path d="M 210 532 C 210 518, 410 518, 410 532 L 410 578 C 410 592, 210 592, 210 578 Z M 210 532 C 210 546, 410 546, 410 532" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="310" y="560" class="node-label" text-anchor="middle"><tspan x="310" dy="0">Logs</tspan></text>
+</g>
+<g id="G10" data-role="Data store" data-status="conceptual" data-evidence="observability layer description">
+  <title>G10: Metrics. Evidence: observability layer description</title>
+  <path d="M 510 532 C 510 518, 710 518, 710 532 L 710 578 C 710 592, 510 592, 510 578 Z M 510 532 C 510 546, 710 546, 710 532" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="610" y="560" class="node-label" text-anchor="middle"><tspan x="610" dy="0">Metrics</tspan></text>
+</g>
+<g id="G11" data-role="Data store" data-status="conceptual" data-evidence="observability layer description">
+  <title>G11: Traces. Evidence: observability layer description</title>
+  <path d="M 810 532 C 810 518, 1010 518, 1010 532 L 1010 578 C 1010 592, 810 592, 810 578 Z M 810 532 C 810 546, 1010 546, 1010 532" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="910" y="560" class="node-label" text-anchor="middle"><tspan x="910" dy="0">Traces</tspan></text>
+</g>
+<g id="G12" data-role="Process" data-status="conceptual" data-evidence="cross-cloud observability">
+  <title>G12: Cross-cloud correlation. Evidence: cross-cloud observability</title>
+  <rect x="1110" y="520" width="210" height="70" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="1215" y="551.5" class="node-label" text-anchor="middle"><tspan x="1215" dy="0">Cross-cloud</tspan><tspan x="1215" dy="17">correlation</tspan></text>
+</g>
+<g id="G13" data-role="External system" data-status="conceptual" data-evidence="case-study problem statement">
+  <title>G13: AWS. Evidence: case-study problem statement</title>
+  <rect x="210" y="680" width="180" height="70" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="216" y="686" width="168" height="58" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="300" y="720" class="node-label" text-anchor="middle"><tspan x="300" dy="0">AWS</tspan></text>
+</g>
+<g id="G14" data-role="External system" data-status="conceptual" data-evidence="case-study problem statement">
+  <title>G14: Azure. Evidence: case-study problem statement</title>
+  <rect x="460" y="680" width="180" height="70" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="466" y="686" width="168" height="58" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="550" y="720" class="node-label" text-anchor="middle"><tspan x="550" dy="0">Azure</tspan></text>
+</g>
+<g id="G15" data-role="External system" data-status="conceptual" data-evidence="case-study problem statement">
+  <title>G15: GCP. Evidence: case-study problem statement</title>
+  <rect x="710" y="680" width="180" height="70" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="716" y="686" width="168" height="58" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="800" y="720" class="node-label" text-anchor="middle"><tspan x="800" dy="0">GCP</tspan></text>
+</g>
+<g id="G16" data-role="Artifact" data-status="conceptual" data-evidence="case-study/fintech-use-case.md">
+  <title>G16: FinTech case-study evidence. Evidence: case-study/fintech-use-case.md</title>
+  <path d="M 960 680 H 1180 V 736 C 1145 720, 995 752, 960 736 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="1070" y="711.5" class="node-label" text-anchor="middle"><tspan x="1070" dy="0">FinTech case-study</tspan><tspan x="1070" dy="17">evidence</tspan></text>
+</g>
+<g id="G17" data-role="Artifact" data-status="conceptual" data-evidence="README.md">
+  <title>G17: SSRN + conference publication. Evidence: README.md</title>
+  <path d="M 1250 680 H 1400 V 736 C 1365 720, 1285 752, 1250 736 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="1325" y="703" class="node-label" text-anchor="middle"><tspan x="1325" dy="0">SSRN +</tspan><tspan x="1325" dy="17">conference</tspan><tspan x="1325" dy="17">publication</tspan></text>
+</g>
+<g transform="translate(60 808)">
+  <rect x="0" y="0" width="760" height="56" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="18" y="17" width="54" height="24" rx="6" fill="#E8F1FB" stroke="#3973AC"/>
+  <text x="82" y="33" class="footer">Process</text>
+  <ellipse cx="170" cy="22" rx="27" ry="6" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <rect x="143" y="22" width="54" height="18" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <text x="207" y="33" class="footer">Evidence</text>
+  <polygon points="300,16 322,29 300,42 278,29" fill="#FFF4D6" stroke="#B7791F"/>
+  <text x="332" y="33" class="footer">Decision</text>
+  <line x1="412" y1="29" x2="478" y2="29" stroke="#3973AC" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="490" y="33" class="footer">Primary flow</text>
+  <line x1="585" y1="29" x2="651" y2="29" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="662" y="33" class="footer">Feedback</text>
+</g>
+<g transform="translate(850 808)">
+  <text x="0" y="15" class="footer">Evidence basis: case-study/fintech-use-case.md, overview and proposed solution, SRE layer description, unified operating model</text>
+  <text x="0" y="34" class="footer">Solid = current/evidenced; dashed node = target/recommended.</text>
+  <text x="0" y="51" class="footer">RA-28 · revision 2026-07-27</text>
+</g>
+</svg>

@@ -31,3 +31,15 @@ flowchart LR
 ## Registry Rule
 
 Every diagram should be traceable to a family, a source file, an export type, and a parent repository reference.
+
+## Repository reference architectures
+
+The complete 31-figure set is available in the
+[Repository Reference Architecture Inventory](reference-architecture-inventory.md).
+Each inventory entry links its editable Draw.io source and SVG, PNG, and PDF
+exports. The generated [QA report](reference-architecture-qa.md) records canvas,
+geometry, format, and raster-dimension checks.
+
+Nine runtime repositories also have icon-based
+[deployment architecture views](deployment-architecture-inventory.md), with a
+separate [deployment QA report](deployment-architecture-qa.md).

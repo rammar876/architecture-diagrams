@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">RA-09: Cloud Transformation Case Studies evidence pipeline</title>
+<desc id="desc">Turn a transformation event into a verified, metrics-grounded, publicly reusable case study.</desc>
+<metadata id="drawio-source" data-encoding="base64">PG14ZmlsZSBob3N0PSJhcHAuZGlhZ3JhbXMubmV0IiBtb2RpZmllZD0iMjAyNi0wNy0yN1QwMDowMDowMC4wMDBaIiBhZ2VudD0iQ29kZXggcmVmZXJlbmNlIGFyY2hpdGVjdHVyZSBnZW5lcmF0b3IiIHZlcnNpb249IjI0LjcuMTciPgo8ZGlhZ3JhbSBpZD0iUkEtMDkiIG5hbWU9IlJBLTA5Ij4KPG14R3JhcGhNb2RlbCBkeD0iMTYwMCIgZHk9IjkwMCIgZ3JpZD0iMSIgZ3JpZFNpemU9IjEwIiBndWlkZXM9IjEiIHRvb2x0aXBzPSIxIiBjb25uZWN0PSIxIiBhcnJvd3M9IjEiIGZvbGQ9IjEiIHBhZ2U9IjEiIHBhZ2VTY2FsZT0iMSIgcGFnZVdpZHRoPSIxNjAwIiBwYWdlSGVpZ2h0PSI5MDAiIGJhY2tncm91bmQ9IiNGRkZGRkYiIG1hdGg9IjAiIHNoYWRvdz0iMCI+Cjxyb290PjxteENlbGwgaWQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1wYWdlIiB2YWx1ZT0iMDAtcGFnZSIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItem9uZXMiIHZhbHVlPSIxMC16b25lcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItbm9kZXMiIHZhbHVlPSIyMC1ub2RlcyIgcGFyZW50PSIwIi8+PG14Q2VsbCBpZD0ibGF5ZXItcHJpbWFyeSIgdmFsdWU9IjMwLXByaW1hcnktZmxvd3MiIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWNvbnRyb2wiIHZhbHVlPSI0MC1jb250cm9sLWZlZWRiYWNrIiBwYXJlbnQ9IjAiLz48bXhDZWxsIGlkPSJsYXllci1ib3VuZGFyeSIgdmFsdWU9IjUwLXRydXN0LWJvdW5kYXJpZXMiIHBhcmVudD0iMCIvPjxteENlbGwgaWQ9ImxheWVyLWFubm90YXRpb25zIiB2YWx1ZT0iNjAtYW5ub3RhdGlvbnMiIHBhcmVudD0iMCIvPgo8bXhDZWxsIGlkPSJwYWdlLWJhY2tncm91bmQiIHZhbHVlPSIiIHN0eWxlPSJzaGFwZT1yZWN0YW5nbGU7ZmlsbENvbG9yPSNGRkZGRkY7c3Ryb2tlQ29sb3I9bm9uZTtsb2NrZWQ9MTsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1wYWdlIj48bXhHZW9tZXRyeSB4PSIwIiB5PSIwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUx4oCTRTYtMS0xIiB2YWx1ZT0iZXZlbnQsIGJhc2VsaW5lLCBuYXJyYXRpdmUsIGV2aWRlbmNlLCB2ZXJpZmllZCBtZXRyaSIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJDMSIgdGFyZ2V0PSJDMiI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUx4oCTRTYtMi0xIiB2YWx1ZT0iIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkMyIiB0YXJnZXQ9IkMzIj48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTHigJNFNi0zLTEiIHZhbHVlPSIiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iQzMiIHRhcmdldD0iQzQiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMeKAk0U2LTQtMSIgdmFsdWU9IiIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9Mi41O2Rhc2hlZD0wO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItcHJpbWFyeSIgc291cmNlPSJDNCIgdGFyZ2V0PSJDNSI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUx4oCTRTYtNS0xIiB2YWx1ZT0iIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yLjU7ZGFzaGVkPTA7ZW5kQXJyb3c9YmxvY2s7ZW5kRmlsbD0xOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1wcmltYXJ5IiBzb3VyY2U9IkM1IiB0YXJnZXQ9IkM2Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTHigJNFNi02LTEiIHZhbHVlPSIiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jMzk3M0FDO3N0cm9rZVdpZHRoPTIuNTtkYXNoZWQ9MDtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLXByaW1hcnkiIHNvdXJjZT0iQzYiIHRhcmdldD0iQzciPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFNy0xLTEiIHZhbHVlPSJyZWdpc3RlcmVkIGNvbnRleHQiIHN0eWxlPSJlZGdlU3R5bGU9b3J0aG9nb25hbEVkZ2VTdHlsZTtyb3VuZGVkPTA7b3J0aG9nb25hbExvb3A9MTtqZXR0eVNpemU9YXV0bztodG1sPTE7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMDtzdHJva2VDb2xvcj0jQjk0QTQ4O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTE7ZW5kQXJyb3c9b3BlbjtlbmRGaWxsPTA7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLWNvbnRyb2wiIHNvdXJjZT0iQzgiIHRhcmdldD0iQzIiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFOC0xLTEiIHZhbHVlPSJvdXRjb21lIG1vZGVsIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0xO2VuZEFycm93PW9wZW47ZW5kRmlsbD0wOyIgZWRnZT0iMSIgcGFyZW50PSJsYXllci1jb250cm9sIiBzb3VyY2U9IkM5IiB0YXJnZXQ9IkM1Ij48bXhHZW9tZXRyeSByZWxhdGl2ZT0iMSIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iRTktMS0xIiB2YWx1ZT0iZWRpdG9yaWFsIHN0cnVjdHVyZSIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSNCOTRBNDg7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MTtlbmRBcnJvdz1vcGVuO2VuZEZpbGw9MDsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItY29udHJvbCIgc291cmNlPSJDMTAiIHRhcmdldD0iQzMiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJFMTAtMS0xIiB2YWx1ZT0iaW5zdWZmaWNpZW50IGV2aWRlbmNlIiBzdHlsZT0iZWRnZVN0eWxlPW9ydGhvZ29uYWxFZGdlU3R5bGU7cm91bmRlZD0wO29ydGhvZ29uYWxMb29wPTE7amV0dHlTaXplPWF1dG87aHRtbD0xO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTA7c3Ryb2tlQ29sb3I9Izc0NTFBNjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0xO2VuZEFycm93PWJsb2NrO2VuZEZpbGw9MTsiIGVkZ2U9IjEiIHBhcmVudD0ibGF5ZXItY29udHJvbCIgc291cmNlPSJDNCIgdGFyZ2V0PSJDMyI+PG14R2VvbWV0cnkgcmVsYXRpdmU9IjEiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkUxMS0xLTEiIHZhbHVlPSJyZXVzZSBmZWVkYmFjayIgc3R5bGU9ImVkZ2VTdHlsZT1vcnRob2dvbmFsRWRnZVN0eWxlO3JvdW5kZWQ9MDtvcnRob2dvbmFsTG9vcD0xO2pldHR5U2l6ZT1hdXRvO2h0bWw9MTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEwO3N0cm9rZUNvbG9yPSM3NDUxQTY7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MTtlbmRBcnJvdz1ibG9jaztlbmRGaWxsPTE7IiBlZGdlPSIxIiBwYXJlbnQ9ImxheWVyLWNvbnRyb2wiIHNvdXJjZT0iQzciIHRhcmdldD0iQzgiPjxteEdlb21ldHJ5IHJlbGF0aXZlPSIxIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJDMSIgdmFsdWU9IlRyYW5zZm9ybWF0aW9uIGV2ZW50IiBldmlkZW5jZT0iY2FzZS1zdHVkaWVzLyoiIHJvbGU9IkludGFrZSIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0ic2hhcGU9cGFyYWxsZWxvZ3JhbTtwZXJpbWV0ZXI9cGFyYWxsZWxvZ3JhbVBlcmltZXRlcjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iNzAiIHk9IjM1NSIgd2lkdGg9IjE4MCIgaGVpZ2h0PSI4MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQzIiIHZhbHVlPSJCZWZvcmUtc3RhdGUgYmFzZWxpbmUiIGV2aWRlbmNlPSJkb2NzL2Nhc2Utc3R1ZHktbWV0aG9kb2xvZ3kubWQiIHJvbGU9IkFydGlmYWN0IiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJzaGFwZT1kb2N1bWVudDtib3VuZGVkTGJsPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0YzRUJGQTtzdHJva2VDb2xvcj0jNzQ1MUE2O3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjI4NSIgeT0iMzU1IiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjgwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJDMyIgdmFsdWU9IkFjdGlvbiArIGRlY2lzaW9uIG5hcnJhdGl2ZSIgZXZpZGVuY2U9ImRvY3MvZXhlY3V0aXZlLXN0b3J5dGVsbGluZy1mcmFtZXdvcmsubWQiIHJvbGU9IlByb2Nlc3MiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTEyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQztzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSI1MDAiIHk9IjM1NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI4MCIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQzQiIHZhbHVlPSJFdmlkZW5jZSBjaGVjayIgZXZpZGVuY2U9ImV2aWRlbmNlL2V2aWRlbmNlLWluZGV4Lm1kIiByb2xlPSJEZWNpc2lvbiIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0icmhvbWJ1czt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRkZGNEQ2O3N0cm9rZUNvbG9yPSNCNzc5MUY7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iNzI1IiB5PSIzNDUiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTAwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJDNSIgdmFsdWU9Ik1ldHJpYyB2YWxpZGF0aW9uIiBldmlkZW5jZT0ibWV0cmljcy9pbXBhY3QtbWV0cmljcy1jYXRhbG9nLm1kIiByb2xlPSJQcm9jZXNzIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJyb3VuZGVkPTE7YXJjU2l6ZT0xMjt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRThGMUZCO3N0cm9rZUNvbG9yPSMzOTczQUM7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iOTMwIiB5PSIzNTUiIHdpZHRoPSIxODAiIGhlaWdodD0iODAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkM2IiB2YWx1ZT0iUHVibGlzaGVkIGNhc2Ugc3R1ZHkiIGV2aWRlbmNlPSJjYXNlLXN0dWRpZXMvKiIgcm9sZT0iQXJ0aWZhY3QiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InNoYXBlPWRvY3VtZW50O2JvdW5kZWRMYmw9MTt3aGl0ZVNwYWNlPXdyYXA7aHRtbD0xO2FsaWduPWNlbnRlcjt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEyO2ZvbnRTdHlsZT0xO2ZpbGxDb2xvcj0jRjNFQkZBO3N0cm9rZUNvbG9yPSM3NDUxQTY7c3Ryb2tlV2lkdGg9MjtkYXNoZWQ9MDsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1ub2RlcyI+PG14R2VvbWV0cnkgeD0iMTE0NSIgeT0iMzU1IiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjgwIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJDNyIgdmFsdWU9IlBvcnRmb2xpbyAvIE1DR1IgcmV1c2UiIGV2aWRlbmNlPSJSRUFETUUubWQiIHJvbGU9IkV4dGVybmFsIHN5c3RlbSIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0icm91bmRlZD0wO2RvdWJsZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGNUY3RkE7c3Ryb2tlQ29sb3I9IzVGNkI3QTtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMzYwIiB5PSIzNTUiIHdpZHRoPSIxNzAiIGhlaWdodD0iODAiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjxteENlbGwgaWQ9IkM4IiB2YWx1ZT0iQ2FzZSByZWdpc3RyeSIgZXZpZGVuY2U9Im1ldHJpY3MvdHJhbnNmb3JtYXRpb24tY2FzZS1yZWdpc3RyeS5tZCIgcm9sZT0iRGF0YSBzdG9yZSIgc3RhdHVzPSJjb25jZXB0dWFsIiBzdHlsZT0ic2hhcGU9Y3lsaW5kZXIzO2JvdW5kZWRMYmw9MTtiYWNrZ3JvdW5kT3V0bGluZT0xO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOUY3RUY7c3Ryb2tlQ29sb3I9IzJFN0Q1QjtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIzMzAiIHk9IjE4MCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI3NiIgYXM9Imdlb21ldHJ5Ii8+PC9teENlbGw+PG14Q2VsbCBpZD0iQzkiIHZhbHVlPSJCdXNpbmVzcy12YWx1ZSBtYXBwaW5nIiBldmlkZW5jZT0ibWV0cmljcy9idXNpbmVzcy12YWx1ZS1tYXBwaW5nLm1kIiByb2xlPSJEYXRhIHN0b3JlIiBzdGF0dXM9ImNvbmNlcHR1YWwiIHN0eWxlPSJzaGFwZT1jeWxpbmRlcjM7Ym91bmRlZExibD0xO2JhY2tncm91bmRPdXRsaW5lPTE7d2hpdGVTcGFjZT13cmFwO2h0bWw9MTthbGlnbj1jZW50ZXI7dmVydGljYWxBbGlnbj1taWRkbGU7Zm9udEZhbWlseT1BcmlhbDtmb250U2l6ZT0xMjtmb250U3R5bGU9MTtmaWxsQ29sb3I9I0U5RjdFRjtzdHJva2VDb2xvcj0jMkU3RDVCO3N0cm9rZVdpZHRoPTI7ZGFzaGVkPTA7IiB2ZXJ0ZXg9IjEiIHBhcmVudD0ibGF5ZXItbm9kZXMiPjxteEdlb21ldHJ5IHg9IjcyMCIgeT0iMTgwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9Ijc2IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD48bXhDZWxsIGlkPSJDMTAiIHZhbHVlPSJUZW1wbGF0ZSArIGVkaXRvcmlhbCBjb250cm9sIiBldmlkZW5jZT0idGVtcGxhdGVzLyoiIHJvbGU9IkNvbnRyb2wiIHN0YXR1cz0iY29uY2VwdHVhbCIgc3R5bGU9InNoYXBlPWhleGFnb247cGVyaW1ldGVyPWhleGFnb25QZXJpbWV0ZXIyO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTI7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNGREVDRUM7c3Ryb2tlQ29sb3I9I0I5NEE0ODtzdHJva2VXaWR0aD0yO2Rhc2hlZD0wOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLW5vZGVzIj48bXhHZW9tZXRyeSB4PSIxMDgwIiB5PSI2MDAiIHdpZHRoPSIyNjAiIGhlaWdodD0iODIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPgo8bXhDZWxsIGlkPSJmaWd1cmUtdGl0bGUiIHZhbHVlPSJSQS0wOSDigJQgQ2xvdWQgVHJhbnNmb3JtYXRpb24gQ2FzZSBTdHVkaWVzIGV2aWRlbmNlIHBpcGVsaW5lIiBzdHlsZT0idGV4dDtodG1sPTE7YWxpZ249bGVmdDt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTI0O2ZvbnRTdHlsZT0xOyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLWFubm90YXRpb25zIj48bXhHZW9tZXRyeSB4PSI2MCIgeT0iMzQiIHdpZHRoPSIxMTAwIiBoZWlnaHQ9IjQyIiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD4KPG14Q2VsbCBpZD0iZmlndXJlLXN1YnRpdGxlIiB2YWx1ZT0iY2xvdWQtdHJhbnNmb3JtYXRpb24tY2FzZS1zdHVkaWVzIMK3IFR1cm4gYSB0cmFuc2Zvcm1hdGlvbiBldmVudCBpbnRvIGEgdmVyaWZpZWQsIG1ldHJpY3MtZ3JvdW5kZWQsIHB1YmxpY2x5IHJldXNhYmxlIGNhc2Ugc3R1ZHkuIiBzdHlsZT0idGV4dDtodG1sPTE7YWxpZ249bGVmdDt2ZXJ0aWNhbEFsaWduPW1pZGRsZTtmb250RmFtaWx5PUFyaWFsO2ZvbnRTaXplPTEzO2ZvbnRDb2xvcj0jNDc1NTY5OyIgdmVydGV4PSIxIiBwYXJlbnQ9ImxheWVyLWFubm90YXRpb25zIj48bXhHZW9tZXRyeSB4PSI2MCIgeT0iNzgiIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjI4IiBhcz0iZ2VvbWV0cnkiLz48L214Q2VsbD4KPG14Q2VsbCBpZD0iZmlndXJlLWJhZGdlIiB2YWx1ZT0iQ09OVEVOVCBXT1JLRkxPVyIgc3R5bGU9InJvdW5kZWQ9MTthcmNTaXplPTUwO3doaXRlU3BhY2U9d3JhcDtodG1sPTE7YWxpZ249Y2VudGVyO3ZlcnRpY2FsQWxpZ249bWlkZGxlO2ZvbnRGYW1pbHk9QXJpYWw7Zm9udFNpemU9MTE7Zm9udFN0eWxlPTE7ZmlsbENvbG9yPSNFOEYxRkI7c3Ryb2tlQ29sb3I9IzM5NzNBQzsiIHZlcnRleD0iMSIgcGFyZW50PSJsYXllci1hbm5vdGF0aW9ucyI+PG14R2VvbWV0cnkgeD0iMTMzMCIgeT0iNDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMzIiIGFzPSJnZW9tZXRyeSIvPjwvbXhDZWxsPjwvcm9vdD4KPC9teEdyYXBoTW9kZWw+CjwvZGlhZ3JhbT4KPC9teGZpbGU+</metadata>
+<defs>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3973AC"/></marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#B94A48" stroke-width="1.5"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7451A6"/></marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8A5A00"/></marker>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+    .figure-title { font-size: 24px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #475569; }
+    .badge { font-size: 11px; font-weight: 700; letter-spacing: .6px; }
+    .zone { font-size: 14px; font-weight: 700; fill: #334155; }
+    .node-label { font-size: 12px; font-weight: 700; }
+    .edge-label { font-size: 10px; fill: #334155; paint-order: stroke; stroke: #FFFFFF; stroke-width: 5px; stroke-linejoin: round; }
+    .footer { font-size: 10px; fill: #475569; }
+  </style>
+</defs>
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<text x="60" y="65" class="figure-title">RA-09 — Cloud Transformation Case Studies evidence pipeline</text>
+<text x="60" y="96" class="subtitle">cloud-transformation-case-studies · Turn a transformation event into a verified, metrics-grounded, publicly reusable case study.</text>
+<rect x="1330" y="40" width="200" height="32" rx="16" fill="#E8F1FB" stroke="#3973AC"/>
+<text x="1430" y="61" class="badge" text-anchor="middle">CONTENT WORKFLOW</text>
+
+<g>
+  <polyline points="250,395 285,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  <text x="250" y="388" class="edge-label" text-anchor="middle">event, baseline, narrative, evidence, veri</text>
+</g>
+<g>
+  <polyline points="465,395 500,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="690,395 725,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="890,395 930,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="1110,395 1145,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="1325,395 1360,395" fill="none" stroke="#3973AC" stroke-width="2.5"  marker-end="url(#arrow-blue)"/>
+  
+</g>
+<g>
+  <polyline points="435,256 435,305.5 375,305.5 375,355" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="435" y="298.5" class="edge-label" text-anchor="middle">registered context</text>
+</g>
+<g>
+  <polyline points="830,256 830,305.5 1020,305.5 1020,355" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="830" y="298.5" class="edge-label" text-anchor="middle">outcome model</text>
+</g>
+<g>
+  <polyline points="1210,600 1210,517.5 595,517.5 595,435" fill="none" stroke="#B94A48" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow-red)"/>
+  <text x="1210" y="510.5" class="edge-label" text-anchor="middle">editorial structure</text>
+</g>
+<g>
+  <polyline points="807.5,445 807.5,500 595,500 595,435" fill="none" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="807.5" y="493" class="edge-label" text-anchor="middle">insufficient evidence</text>
+</g>
+<g>
+  <polyline points="1445,435 1445,490 435,490 435,256" fill="none" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="1445" y="483" class="edge-label" text-anchor="middle">reuse feedback</text>
+</g>
+<g id="C1" data-role="Intake" data-status="conceptual" data-evidence="case-studies/*">
+  <title>C1: Transformation event. Evidence: case-studies/*</title>
+  <polygon points="88,355 250,355 232,435 70,435" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="160" y="391.5" class="node-label" text-anchor="middle"><tspan x="160" dy="0">Transformation</tspan><tspan x="160" dy="17">event</tspan></text>
+</g>
+<g id="C2" data-role="Artifact" data-status="conceptual" data-evidence="docs/case-study-methodology.md">
+  <title>C2: Before-state baseline. Evidence: docs/case-study-methodology.md</title>
+  <path d="M 285 355 H 465 V 421 C 430 405, 320 437, 285 421 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="375" y="391.5" class="node-label" text-anchor="middle"><tspan x="375" dy="0">Before-state</tspan><tspan x="375" dy="17">baseline</tspan></text>
+</g>
+<g id="C3" data-role="Process" data-status="conceptual" data-evidence="docs/executive-storytelling-framework.md">
+  <title>C3: Action + decision narrative. Evidence: docs/executive-storytelling-framework.md</title>
+  <rect x="500" y="355" width="190" height="80" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="595" y="391.5" class="node-label" text-anchor="middle"><tspan x="595" dy="0">Action + decision</tspan><tspan x="595" dy="17">narrative</tspan></text>
+</g>
+<g id="C4" data-role="Decision" data-status="conceptual" data-evidence="evidence/evidence-index.md">
+  <title>C4: Evidence check. Evidence: evidence/evidence-index.md</title>
+  <polygon points="807.5,345 890,395 807.5,445 725,395" fill="#FFF4D6" stroke="#B7791F" stroke-width="2"/>
+  <text x="807.5" y="400" class="node-label" text-anchor="middle"><tspan x="807.5" dy="0">Evidence check</tspan></text>
+</g>
+<g id="C5" data-role="Process" data-status="conceptual" data-evidence="metrics/impact-metrics-catalog.md">
+  <title>C5: Metric validation. Evidence: metrics/impact-metrics-catalog.md</title>
+  <rect x="930" y="355" width="180" height="80" rx="12" fill="#E8F1FB" stroke="#3973AC" stroke-width="2"/>
+  <text x="1020" y="400" class="node-label" text-anchor="middle"><tspan x="1020" dy="0">Metric validation</tspan></text>
+</g>
+<g id="C6" data-role="Artifact" data-status="conceptual" data-evidence="case-studies/*">
+  <title>C6: Published case study. Evidence: case-studies/*</title>
+  <path d="M 1145 355 H 1325 V 421 C 1290 405, 1180 437, 1145 421 Z" fill="#F3EBFA" stroke="#7451A6" stroke-width="2"/>
+  <text x="1235" y="391.5" class="node-label" text-anchor="middle"><tspan x="1235" dy="0">Published case</tspan><tspan x="1235" dy="17">study</tspan></text>
+</g>
+<g id="C7" data-role="External system" data-status="conceptual" data-evidence="README.md">
+  <title>C7: Portfolio / MCGR reuse. Evidence: README.md</title>
+  <rect x="1360" y="355" width="170" height="80" rx="2" fill="#F5F7FA" stroke="#5F6B7A" stroke-width="2"/><rect x="1366" y="361" width="158" height="68" rx="1" fill="none" stroke="#5F6B7A" stroke-width="1"/>
+  <text x="1445" y="391.5" class="node-label" text-anchor="middle"><tspan x="1445" dy="0">Portfolio / MCGR</tspan><tspan x="1445" dy="17">reuse</tspan></text>
+</g>
+<g id="C8" data-role="Data store" data-status="conceptual" data-evidence="metrics/transformation-case-registry.md">
+  <title>C8: Case registry. Evidence: metrics/transformation-case-registry.md</title>
+  <path d="M 330 192 C 330 178, 540 178, 540 192 L 540 244 C 540 258, 330 258, 330 244 Z M 330 192 C 330 206, 540 206, 540 192" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="435" y="223" class="node-label" text-anchor="middle"><tspan x="435" dy="0">Case registry</tspan></text>
+</g>
+<g id="C9" data-role="Data store" data-status="conceptual" data-evidence="metrics/business-value-mapping.md">
+  <title>C9: Business-value mapping. Evidence: metrics/business-value-mapping.md</title>
+  <path d="M 720 192 C 720 178, 940 178, 940 192 L 940 244 C 940 258, 720 258, 720 244 Z M 720 192 C 720 206, 940 206, 940 192" fill="#E9F7EF" stroke="#2E7D5B" stroke-width="2"/>
+  <text x="830" y="223" class="node-label" text-anchor="middle"><tspan x="830" dy="0">Business-value mapping</tspan></text>
+</g>
+<g id="C10" data-role="Control" data-status="conceptual" data-evidence="templates/*">
+  <title>C10: Template + editorial control. Evidence: templates/*</title>
+  <polygon points="1098,600 1322,600 1340,641 1322,682 1098,682 1080,641" fill="#FDECEC" stroke="#B94A48" stroke-width="2"/>
+  <text x="1210" y="646" class="node-label" text-anchor="middle"><tspan x="1210" dy="0">Template + editorial control</tspan></text>
+</g>
+<g transform="translate(60 808)">
+  <rect x="0" y="0" width="760" height="56" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="18" y="17" width="54" height="24" rx="6" fill="#E8F1FB" stroke="#3973AC"/>
+  <text x="82" y="33" class="footer">Process</text>
+  <ellipse cx="170" cy="22" rx="27" ry="6" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <rect x="143" y="22" width="54" height="18" fill="#E9F7EF" stroke="#2E7D5B"/>
+  <text x="207" y="33" class="footer">Evidence</text>
+  <polygon points="300,16 322,29 300,42 278,29" fill="#FFF4D6" stroke="#B7791F"/>
+  <text x="332" y="33" class="footer">Decision</text>
+  <line x1="412" y1="29" x2="478" y2="29" stroke="#3973AC" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="490" y="33" class="footer">Primary flow</text>
+  <line x1="585" y1="29" x2="651" y2="29" stroke="#7451A6" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow-purple)"/>
+  <text x="662" y="33" class="footer">Feedback</text>
+</g>
+<g transform="translate(850 808)">
+  <text x="0" y="15" class="footer">Evidence basis: case-studies/*, docs/case-study-methodology.md, docs/executive-storytelling-framework.md, evidence/evidence-index.md</text>
+  <text x="0" y="34" class="footer">Solid = current/evidenced; dashed node = target/recommended.</text>
+  <text x="0" y="51" class="footer">RA-09 · revision 2026-07-27</text>
+</g>
+</svg>
